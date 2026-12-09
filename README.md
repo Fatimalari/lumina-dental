@@ -22,6 +22,8 @@ A responsive 5-page website for a modern dental clinic, built with plain HTML, C
 Open `index.html` in a browser. No build step.
 
 ## Photos
+The blog photos (`blog-featured.jpg`, `blog-1.jpg` … `blog-6.jpg`) are AI-generated for this project and already included.
+
 Put these in `assets/images/`. Until a file exists, a soft blue placeholder shows in its place.
 
 | File | Where |
