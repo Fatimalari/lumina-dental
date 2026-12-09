@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumina Dental | Modern, Gentle Dental Care</title>
+  <meta name="description" content="Lumina Dental combines advanced dentistry, personalized treatment, and a patient-first approach to make every visit comfortable and stress-free.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Titillium+Web:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">Lumina Dental</a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link is-active">Home</a></li>
+          <li><a href="#about" class="nav__link">About Us</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#specialists" class="nav__link">Career</a></li>
+          <li><a href="#blog" class="nav__link">Blogs</a></li>
+          <li><a href="#contact" class="nav__link">Contact Us</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--primary nav__cta-mobile">Book an Appointment</a>
+      </nav>
+
+      <a href="#contact" class="btn btn--primary header__cta">Book an Appointment</a>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__bg" style="background-image:url('assets/images/hero.jpg')"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title reveal">Redefining The Dental Care Experience</h1>
+        <p class="hero__text reveal">Combining advanced dentistry, personalized treatment, and a patient-first approach to make every visit comfortable and stress-free.</p>
+        <div class="hero__actions reveal">
+          <a href="#contact" class="btn btn--primary">Book an Appointment</a>
+          <a href="#services" class="btn btn--outline-light">Explore All Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <span class="tag reveal">Who We Are</span>
+          <div class="about__body">
+            <p class="about__lead reveal">At our clinic, we provide modern dental care to keep your smile healthy, confident, and long-lasting. Our team delivers gentle treatments with advanced technology, comfort, and trust at every step.</p>
+            <a href="#specialists" class="btn btn--primary reveal">About Us</a>
+          </div>
+        </div>
+
+        <ul class="stats">
+          <li class="stat reveal">
+            <span class="stat__value"><span data-count="2">0</span> +</span>
+            <span class="stat__label">Years of Experience</span>
+          </li>
+          <li class="stat reveal">
+            <span class="stat__value"><span data-count="16">0</span> %</span>
+            <span class="stat__label">Patient Satisfaction</span>
+          </li>
+          <li class="stat reveal">
+            <span class="stat__value"><span data-count="1.0" data-decimals="1">0</span> K</span>
+            <span class="stat__label">Happy Patients</span>
+          </li>
+          <li class="stat reveal">
+            <span class="stat__value"><span data-count="1.0" data-decimals="1">0</span> K</span>
+            <span class="stat__label">Successful Treatments</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <span class="tag reveal">Services</span>
+        <div class="section__head">
+          <h2 class="section__title reveal">Explore The Full Range Of Our Dental Treatments</h2>
+          <a href="#services" class="btn btn--primary reveal">View All Services</a>
+        </div>
+
+        <div class="cards cards--3">
+          <article class="card service reveal">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 3c-2.2 0-4 1.8-4 4.3 0 2.6 1 4.4 1.6 7 .5 2.2.9 6.7 2.6 6.7 1.6 0 1.5-4.5 2.6-5.6.4-.4.8-.4 1.2-.4s.8 0 1.2.4c1.1 1.1 1 5.6 2.6 5.6 1.7 0 2.1-4.5 2.6-6.7.6-2.6 1.6-4.4 1.6-7C21 4.8 19.2 3 17 3c-1.9 0-2.9 1-5 1S8.9 3 7 3z"/><circle cx="16.5" cy="16.5" r="2.5"/><path d="M18.3 18.3 20 20"/></svg>
+            </span>
+            <h3 class="service__title">Dental Checkups</h3>
+            <p class="service__text">Preventive exam and professional clean to keep your teeth healthy.</p>
+            <a href="#contact" class="link-arrow" data-service="Dental Checkups">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card service reveal">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v5l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 14h9"/></svg>
+            </span>
+            <h3 class="service__title">Scaling &amp; Polishing</h3>
+            <p class="service__text">Professional cleaning to remove plaque and keep your gums healthy.</p>
+            <a href="#contact" class="link-arrow" data-service="Scaling &amp; Polishing">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card service reveal">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m4 4 16 16"/><path d="M14.5 4.5 19.5 9.5 9.5 19.5 4.5 14.5z"/><path d="M11 10h.01M13 12h.01"/></svg>
+            </span>
+            <h3 class="service__title">Emergency Dental Care</h3>
+            <p class="service__text">Same-day appointments for toothaches, broken teeth, and urgent dental pain.</p>
+            <a href="#contact" class="link-arrow" data-service="Emergency Dental Care">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card service reveal">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 3c-2.2 0-4 1.8-4 4.3 0 2.6 1 4.4 1.6 7 .5 2.2.9 6.7 2.6 6.7 1.6 0 1.5-4.5 2.6-5.6.4-.4.8-.4 1.2-.4s.8 0 1.2.4c1.1 1.1 1 5.6 2.6 5.6 1.7 0 2.1-4.5 2.6-6.7.6-2.6 1.6-4.4 1.6-7C21 4.8 19.2 3 17 3c-1.9 0-2.9 1-5 1S8.9 3 7 3z"/><path d="M15.5 6.5v3M14 8h3"/></svg>
+            </span>
+            <h3 class="service__title">Teeth Whitening</h3>
+            <p class="service__text">Brighten your smile up to 8 shades in a single professional in-clinic session.</p>
+            <a href="#contact" class="link-arrow" data-service="Teeth Whitening">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card service reveal">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="5"/><path d="M8 7v10M12 7v10M16 7v10M3 12h18"/></svg>
+            </span>
+            <h3 class="service__title">Invisalign/Braces</h3>
+            <p class="service__text">Straighten misaligned teeth with clear aligners or traditional braces discreetly.</p>
+            <a href="#contact" class="link-arrow" data-service="Invisalign/Braces">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="card service reveal">
+            <span class="service__icon service__icon--fill" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-8-4.9-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.1-8 11-8 11z"/></svg>
+            </span>
+            <h3 class="service__title">Dental Implants</h3>
+            <p class="service__text">Permanent replacement for missing teeth that looks, feels, and functions naturally.</p>
+            <a href="#contact" class="link-arrow" data-service="Dental Implants">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EMERGENCY ============ -->
+    <section class="emergency-wrap">
+      <div class="container">
+        <div class="emergency reveal">
+          <div class="emergency__text">
+            <h2 class="emergency__title">Dental Emergency?<br>No Need To Wait, Just Call.</h2>
+            <p>Sudden pain, a broken tooth, or a knocked-out filling can't wait for a scheduled slot. Call us directly and our team will reserve a same-day spot for you right away.</p>
+            <ul class="chips">
+              <li>Same-Day Priority</li>
+              <li>Spot Reserved On Call</li>
+              <li>Gentle Expert Care</li>
+            </ul>
+          </div>
+          <div class="emergency__card">
+            <span class="emergency__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            </span>
+            <span class="emergency__label">Our Emergency Line</span>
+            <a href="tel:+3612345678" class="emergency__phone">+36 1 234 5678</a>
+            <a href="tel:+3612345678" class="btn btn--primary btn--block">Call Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SPECIALISTS ============ -->
+    <section class="section specialists" id="specialists">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <span class="tag reveal">Our Specialists</span>
+          <h2 class="section__title reveal">Experienced Specialists You Can Trust</h2>
+        </div>
+
+        <div class="cards cards--3">
+          <figure class="doctor reveal">
+            <img src="assets/images/doctor-1.jpg" alt="Dr Wang, Prosthodontist" loading="lazy">
+            <figcaption><strong>Dr Wang</strong><span>Prosthodontist</span></figcaption>
+          </figure>
+          <figure class="doctor reveal">
+            <img src="assets/images/doctor-2.jpg" alt="Dr Amelie, Oral Surgeon" loading="lazy">
+            <figcaption><strong>Dr Amelie</strong><span>Oral Surgeon</span></figcaption>
+          </figure>
+          <figure class="doctor reveal">
+            <img src="assets/images/doctor-3.jpg" alt="Dr Alex, Periodontist" loading="lazy">
+            <figcaption><strong>Dr Alex</strong><span>Periodontist</span></figcaption>
+          </figure>
+          <figure class="doctor reveal">
+            <img src="assets/images/doctor-4.jpg" alt="Dr Olivia, Endodontist" loading="lazy">
+            <figcaption><strong>Dr Olivia</strong><span>Endodontist</span></figcaption>
+          </figure>
+          <figure class="doctor reveal">
+            <img src="assets/images/doctor-5.jpg" alt="Dr Dora, General Dentist" loading="lazy">
+            <figcaption><strong>Dr Dora</strong><span>General Dentist</span></figcaption>
+          </figure>
+          <figure class="doctor reveal">
+            <img src="assets/images/doctor-6.jpg" alt="Dr Isabella, General Dentist" loading="lazy">
+            <figcaption><strong>Dr Isabella</strong><span>General Dentist</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <span class="tag reveal">Testimonials</span>
+        <div class="section__head">
+          <h2 class="section__title reveal">Trusted Smiles, Real Patient Experiences</h2>
+          <div class="slider-nav reveal">
+            <button class="slider-btn" id="prev" aria-label="Previous testimonials">
+              <svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+            </button>
+            <button class="slider-btn" id="next" aria-label="Next testimonials">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="slider reveal" id="slider">
+          <div class="slider__track" id="track">
+            <article class="card review">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>"From the moment I walked in, the team made me feel comfortable and cared for. The treatment was smooth, professional, and completely stress-free."</blockquote>
+              <div class="review__author"><span class="avatar" style="--h:25">SJ</span>Sarah John</div>
+            </article>
+            <article class="card review">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>"I had been avoiding dental visits for years, but the dentists here completely changed my experience. Friendly staff, modern clinic, and amazing results."</blockquote>
+              <div class="review__author"><span class="avatar" style="--h:220">DR</span>Danial Richard</div>
+            </article>
+            <article class="card review">
+              <div class="stars" aria-label="4 out of 5 stars">★★★★<span class="star-off">★</span></div>
+              <blockquote>"I came in for an emergency appointment and was treated quickly with so much professionalism. Highly recommended for anyone looking for trusted dental care."</blockquote>
+              <div class="review__author"><span class="avatar" style="--h:180">MT</span>Michael Tom</div>
+            </article>
+            <article class="card review">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>"My whitening session was quick and painless. The results were visible immediately and the team explained every step along the way."</blockquote>
+              <div class="review__author"><span class="avatar" style="--h:320">EK</span>Emma Kovacs</div>
+            </article>
+            <article class="card review">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>"Getting my implant here was the best decision. Clear pricing, gentle care, and a follow-up call the next day to check on me."</blockquote>
+              <div class="review__author"><span class="avatar" style="--h:140">LN</span>Lukas Nagy</div>
+            </article>
+            <article class="card review">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>"My kids actually look forward to their checkups now. The whole clinic is calm, bright, and the dentists are wonderfully patient."</blockquote>
+              <div class="review__author"><span class="avatar" style="--h:265">AP</span>Anna Papp</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="contact__bg" style="background-image:url('assets/images/contact.jpg')"></div>
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <span class="tag tag--light reveal">Contact Us</span>
+          <h2 class="section__title section__title--light reveal">Get In Touch With Our Team</h2>
+          <dl class="contact__list reveal">
+            <dt>Location</dt>
+            <dd>32, Fourish street, Debrecen, Hungary, 4276</dd>
+            <dt>Phone Number</dt>
+            <dd><a href="tel:+3612345678">+36 1 234 5678</a></dd>
+            <dt>Email Address</dt>
+            <dd><a href="mailto:hello@luminadental.com">hello@luminadental.com</a></dd>
+          </dl>
+        </div>
+
+        <form class="form reveal" id="contact-form" novalidate>
+          <h3 class="form__title">Send Us A Message</h3>
+          <p class="form__sub">So our teams can reach out to you on time</p>
+
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your full name" required autocomplete="name">
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input id="email" name="email" type="email" placeholder="Enter your email address" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input id="phone" name="phone" type="tel" placeholder="e.g. 36305415970" autocomplete="tel">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="service">Select Service</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select Service</option>
+              <option>Dental Checkups</option>
+              <option>Scaling &amp; Polishing</option>
+              <option>Emergency Dental Care</option>
+              <option>Teeth Whitening</option>
+              <option>Invisalign/Braces</option>
+              <option>Dental Implants</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us how we can help."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block" id="submit" disabled>Send Message</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ BLOG ============ -->
+    <section class="section blog" id="blog">
+      <div class="container">
+        <span class="tag reveal">Our Blog</span>
+        <div class="section__head">
+          <h2 class="section__title reveal">Lumina Editorial</h2>
+          <a href="#blog" class="btn btn--primary reveal">See All Blogs</a>
+        </div>
+
+        <div class="cards cards--3">
+          <article class="card post reveal">
+            <img src="assets/images/blog-1.jpg" alt="Digital scan of teeth on two monitors" loading="lazy">
+            <div class="post__meta"><time datetime="2026-03-05">March 5, 2026</time><span class="read"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 min read</span></div>
+            <h3 class="post__title">How Digital Invisalign Scanning Makes Orthodontic Treatment Easy</h3>
+            <p class="post__text">Advanced digital scanning creates precise treatment plans without the discomfort of traditional dental impressions.</p>
+            <a href="#blog" class="link-arrow">Read More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="card post reveal">
+            <img src="assets/images/blog-2.jpg" alt="Hand holding a toothbrush" loading="lazy">
+            <div class="post__meta"><time datetime="2026-03-04">March 4, 2026</time><span class="read"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>10 min read</span></div>
+            <h3 class="post__title">Are You Brushing Your Teeth Correctly? Common Mistakes To Avoid</h3>
+            <p class="post__text">Small brushing mistakes can lead to cavities and gum problems. Learn the simple habits to keep your smile healthy and bright.</p>
+            <a href="#blog" class="link-arrow">Read More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="card post reveal">
+            <img src="assets/images/blog-3.jpg" alt="Dentist seen from the patient's chair" loading="lazy">
+            <div class="post__meta"><time datetime="2026-03-01">March 1, 2026</time><span class="read"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 min read</span></div>
+            <h3 class="post__title">What Dentists See Before You Feel Tooth Pain</h3>
+            <p class="post__text">Many dental problems begin long before symptoms appear. Learn the early warning signs to prevent those problems.</p>
+            <a href="#blog" class="link-arrow">Read More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo">Lumina Dental</a>
+          <p>Modern, gentle dental care built around your comfort, confidence, and long-term health.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#blog">Blogs</a></li>
+            <li><a href="#specialists">Career</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul>
+            <li><a href="tel:+3612345678">+36 1 234 5678</a></li>
+            <li><a href="mailto:hello@luminadental.com">hello@luminadental.com</a></li>
+            <li>32, Fourish street,<br>Hungary, 4276</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Office Hours</h4>
+          <ul>
+            <li>Monday – Thursday<br>8:00 AM – 6:00 PM</li>
+            <li>Friday – Saturday<br>9:00 AM – 4:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__copy">Copyright © <span id="year">2026</span> Lumina Dental. All Rights Reserved</p>
+      <div class="footer__word" aria-hidden="true">LUMINA DENTAL</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
