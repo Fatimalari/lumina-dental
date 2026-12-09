@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Lumina Dental</title>
+  <meta name="claude:search" content="The About page of the Lumina Dental clinic website. It shows the clinic's story, key numbers, mission values, dental technology, a practice tour video and the team of specialists. White and navy design with photo cards.">
+  <meta name="description" content="Meet Lumina Dental: a modern clinic in Debrecen combining clinical precision, advanced technology and gentle, patient-first care.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">Lumina Dental</a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link is-active" aria-current="page">About Us</a></li>
+          <li><a href="index.html#services" class="nav__link">Services</a></li>
+          <li><a href="about.html#specialists" class="nav__link">Career</a></li>
+          <li><a href="blogs.html" class="nav__link">Blogs</a></li>
+          <li><a href="contact.html" class="nav__link">Contact Us</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary nav__cta-mobile">Book an Appointment</a>
+      </nav>
+
+      <a href="contact.html" class="btn btn--primary header__cta">Book an Appointment</a>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero hero--page" id="top">
+      <div class="hero__bg" style="background-image:url('assets/images/about-hero.jpg')"></div>
+      <div class="container hero__content">
+        <span class="tag tag--light reveal">About Us</span>
+        <h1 class="hero__title reveal">Care Built Around You, Backed by Real Expertise</h1>
+        <p class="hero__text reveal">Lumina Dental is a modern clinic in Debrecen where clinical precision meets a calm, unhurried experience. We treat every patient the way we would want our own family treated: with honesty, gentleness, and care that lasts.</p>
+      </div>
+    </section>
+
+    <!-- ============ WHO WE ARE ============ -->
+    <section class="section about">
+      <div class="container">
+        <div class="about__grid">
+          <span class="tag reveal">Who We Are</span>
+          <div class="about__body">
+            <p class="about__lead reveal">At our clinic, we provide modern dental care to keep your smile healthy, confident, and long-lasting. Our team delivers gentle treatments with advanced technology, comfort, and trust at every step.</p>
+          </div>
+        </div>
+
+        <ul class="stats">
+          <li class="stat reveal">
+            <span class="stat__value"><span data-count="2">0</span> +</span>
+            <span class="stat__label">Years of Experience</span>
+          </li>
+          <li class="stat reveal">
+            <span class="stat__value"><span data-count="16">0</span> %</span>
+            <span class="stat__label">Patient Satisfaction</span>
+          </li>
+          <li class="stat reveal">
+            <span class="stat__value"><span data-count="1.0" data-decimals="1">0</span> K</span>
+            <span class="stat__label">Happy Patients</span>
+          </li>
+          <li class="stat reveal">
+            <span class="stat__value"><span data-count="1.0" data-decimals="1">0</span> K</span>
+            <span class="stat__label">Successful Treatments</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ MISSION ============ -->
+    <section class="section mission" style="padding-top:24px">
+      <div class="container">
+        <span class="tag reveal">Mission</span>
+        <div class="section__head">
+          <h2 class="section__title reveal">The Dental Partners You Have Been Missing</h2>
+        </div>
+        <div class="cards cards--3">
+          <article class="card reveal">
+            <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v4M8 7h8l-1 5H9z"/><path d="M9 12v3a3 3 0 0 0 6 0v-3"/><path d="M12 18v3"/></svg></span>
+            <h3 class="service__title">Clinical Integrity</h3>
+            <p class="service__text">We bridge the gap between complex biology and precise treatment, ensuring every procedure is minimally invasive and anatomically sound.</p>
+          </article>
+          <article class="card reveal">
+            <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+            <h3 class="service__title">Human Connection</h3>
+            <p class="service__text">We prioritize your comfort by combining a serene environment with transparent, anxiety-free communication. From first scan to final recovery.</p>
+          </article>
+          <article class="card reveal">
+            <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg></span>
+            <h3 class="service__title">Biological Harmony</h3>
+            <p class="service__text">Our commitment goes beyond the clinic: we focus on the preservation of your natural smile through bio-compatible materials and preventive care.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECHNOLOGY ============ -->
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <span class="tag reveal">Technology</span>
+        <div class="section__head">
+          <h2 class="section__title reveal">Advanced systems for clinical precision</h2>
+        </div>
+        <p class="tech-text reveal">Leveraging next-generation robotics and 3D diagnostics to eliminate guesswork and prioritize your biological safety.</p>
+        <div class="cards cards--3">
+          <article class="tech-card reveal">
+            <img src="assets/images/tech-1.jpg" alt="" loading="lazy">
+            <h3>Intraoral<br>3D Scanner</h3>
+            <p>We replace traditional molds with digital impressions, capturing every contour of your teeth with micron-level accuracy.</p>
+          </article>
+          <article class="tech-card reveal">
+            <img src="assets/images/tech-2.jpg" alt="" loading="lazy">
+            <h3>Low Radiation CBCT<br>(3D X-Ray)</h3>
+            <p>Our advanced cone-beam imaging provides a detailed 3D view of your bone structure and nerves while minimizing radiation exposure.</p>
+          </article>
+          <article class="tech-card reveal">
+            <img src="assets/images/tech-3.jpg" alt="" loading="lazy">
+            <h3>Soft Tissue<br>Dental Laser</h3>
+            <p>We utilize precision lasers for bloodless, suture-free procedures that significantly reduce healing time and post-operative discomfort.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OUR SPACE ============ -->
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <span class="tag reveal">Our Space</span>
+        <div class="section__head">
+          <h2 class="section__title reveal">Experience Our Modern Dental Practice</h2>
+        </div>
+        <div class="video reveal" id="practice-video" data-src="assets/video/practice.mp4">
+          <img src="assets/images/practice.jpg" alt="Treatment room at Lumina Dental" loading="lazy">
+          <button class="play" aria-label="Play video of our practice"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg></button>
+          <p class="video__note" hidden>The practice tour video is coming soon.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SPECIALISTS ============ -->
+    <section class="section specialists" style="padding-top:24px" id="specialists">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <span class="tag reveal">Our Specialists</span>
+          <h2 class="section__title reveal">Experienced Specialists You Can Trust</h2>
+        </div>
+
+        <div class="cards cards--3">
+          <figure class="doctor reveal">
+            <img src="assets/images/doctor-1.jpg" alt="Dr Wang, Prosthodontist" loading="lazy">
+            <figcaption><strong>Dr Wang</strong><span>Prosthodontist</span></figcaption>
+          </figure>
+          <figure class="doctor reveal">
+            <img src="assets/images/doctor-2.jpg" alt="Dr Amelie, Oral Surgeon" loading="lazy">
+            <figcaption><strong>Dr Amelie</strong><span>Oral Surgeon</span></figcaption>
+          </figure>
+          <figure class="doctor reveal">
+            <img src="assets/images/doctor-3.jpg" alt="Dr Alex, Periodontist" loading="lazy">
+            <figcaption><strong>Dr Alex</strong><span>Periodontist</span></figcaption>
+          </figure>
+          <figure class="doctor reveal">
+            <img src="assets/images/doctor-4.jpg" alt="Dr Olivia, Endodontist" loading="lazy">
+            <figcaption><strong>Dr Olivia</strong><span>Endodontist</span></figcaption>
+          </figure>
+          <figure class="doctor reveal">
+            <img src="assets/images/doctor-5.jpg" alt="Dr Dora, General Dentist" loading="lazy">
+            <figcaption><strong>Dr Dora</strong><span>General Dentist</span></figcaption>
+          </figure>
+          <figure class="doctor reveal">
+            <img src="assets/images/doctor-6.jpg" alt="Dr Isabella, General Dentist" loading="lazy">
+            <figcaption><strong>Dr Isabella</strong><span>General Dentist</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section style="padding-bottom:96px">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>Not Sure What Treatment You Need?</h2>
+          <p>Schedule a consultation with our team and receive personalized guidance to help you understand your options and choose the treatment that best suits your needs.</p>
+          <a href="contact.html" class="btn btn--light">Book an Appointment</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">Lumina Dental</a>
+          <p>Modern, gentle dental care built around your comfort, confidence, and long-term health.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="about.html#specialists">Career</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul>
+            <li><a href="tel:+3612345678">+36 1 234 5678</a></li>
+            <li><a href="mailto:hello@luminadental.com">hello@luminadental.com</a></li>
+            <li>32, Feuridi street,<br>Hungary, 4276</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Office Hours</h4>
+          <ul>
+            <li>Monday – Thursday<br>8:00 AM – 6:00 PM</li>
+            <li>Friday – Saturday<br>8:00 AM – 4:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__copy">Copyright © <span id="year">2026</span> Lumina Dental. All Rights Reserved</p>
+      <div class="footer__word" aria-hidden="true">LUMINA DENTAL</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

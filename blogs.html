@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blogs | Lumina Dental</title>
+  <meta name="claude:search" content="The blog listing page of the Lumina Dental website. Visitors read a featured article, filter posts by category, search articles and subscribe to a newsletter. Clean white cards with navy accents, like a clinic magazine.">
+  <meta name="description" content="Lumina Editorial: dental care tips, treatment guides and oral health insights from the Lumina Dental team.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">Lumina Dental</a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link">About Us</a></li>
+          <li><a href="index.html#services" class="nav__link">Services</a></li>
+          <li><a href="about.html#specialists" class="nav__link">Career</a></li>
+          <li><a href="blogs.html" class="nav__link is-active" aria-current="page">Blogs</a></li>
+          <li><a href="contact.html" class="nav__link">Contact Us</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary nav__cta-mobile">Book an Appointment</a>
+      </nav>
+
+      <a href="contact.html" class="btn btn--primary header__cta">Book an Appointment</a>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <div class="container">
+        <span class="tag reveal">Blogs</span>
+        <h1 class="page-title reveal">Lumina Editorial</h1>
+        <p class="reveal">Insights, tips, and dental care guidance to help you maintain a healthy smile and stay informed about modern oral health and treatments.</p>
+      </div>
+    </section>
+
+    <section style="padding-bottom:96px">
+      <div class="container">
+        <article class="featured reveal">
+          <a href="blog-post.html"><img class="featured__img" src="assets/images/blog-featured.jpg" alt="Smiling patient during a dental check with a mirror"></a>
+          <div class="featured__body">
+            <span class="badge">Featured Insight</span>
+            <h2 class="featured__title"><a href="blog-post.html">The Importance of Regular Scaling &amp; Polishing</a></h2>
+            <p>A simple preventive treatment that helps protect your teeth, gums, and overall oral health.</p>
+            <div class="author">
+              <img src="assets/images/author-david.jpg" alt="">
+              <div><strong>Dr David Tom</strong><span>General Dentist • 12 min read</span></div>
+            </div>
+          </div>
+        </article>
+
+        <div class="toolbar">
+          <div class="filters" role="group" aria-label="Filter by category">
+            <button class="filter" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" data-filter="hygiene" aria-pressed="false">Oral Hygiene</button>
+            <button class="filter" data-filter="treatments" aria-pressed="false">Treatments</button>
+            <button class="filter" data-filter="cosmetic" aria-pressed="false">Cosmetic</button>
+            <button class="filter" data-filter="pediatric" aria-pressed="false">Pediatric</button>
+            <button class="filter" data-filter="prevention" aria-pressed="false">Prevention &amp; Tips</button>
+          </div>
+          <form class="search" id="search-form" role="search">
+            <label for="blog-search" class="sr-only">Search articles</label>
+            <input id="blog-search" type="search" placeholder="Search">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </form>
+        </div>
+
+        <div class="cards cards--3" id="post-grid">
+          <article class="card post reveal" data-category="treatments">
+            <img src="assets/images/blog-1.jpg" alt="Digital scan of teeth on two monitors" loading="lazy">
+            <div class="post__meta"><time datetime="2025-03-05">March 5, 2025</time><span class="read"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 min read</span></div>
+            <h3 class="post__title">How Digital Invisalign Scanning Makes Orthodontic Treatment Easy</h3>
+            <p class="post__text">Advanced digital scanning creates precise treatment plans without the discomfort of traditional dental impressions.</p>
+            <a href="blog-post.html" class="link-arrow">Read More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="card post reveal" data-category="hygiene">
+            <img src="assets/images/blog-2.jpg" alt="Hand holding a toothbrush" loading="lazy">
+            <div class="post__meta"><time datetime="2025-03-04">March 4, 2025</time><span class="read"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>10 min read</span></div>
+            <h3 class="post__title">Are You Brushing Your Teeth Correctly? Common Mistakes To Avoid</h3>
+            <p class="post__text">Small brushing mistakes can lead to cavities and gum problems. Learn the simple habits to keep your smile healthy and bright.</p>
+            <a href="blog-post.html" class="link-arrow">Read More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="card post reveal" data-category="prevention">
+            <img src="assets/images/blog-3.jpg" alt="Dentist seen from the patient's chair" loading="lazy">
+            <div class="post__meta"><time datetime="2025-03-01">March 1, 2025</time><span class="read"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 min read</span></div>
+            <h3 class="post__title">What Dentists See Before You Feel Tooth Pain</h3>
+            <p class="post__text">Many dental problems begin long before symptoms appear. Learn the early warning signs to prevent those problems.</p>
+            <a href="blog-post.html" class="link-arrow">Read More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="card post reveal" data-category="hygiene">
+            <img src="assets/images/blog-4.jpg" alt="Close-up of a professional tooth polish" loading="lazy">
+            <div class="post__meta"><time datetime="2025-03-05">March 5, 2025</time><span class="read"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>15 min read</span></div>
+            <h3 class="post__title">The Importance of Professional Dental Cleaning for Healthy Gums</h3>
+            <p class="post__text">Why regular cleanings are essential for preventing plaque buildup and maintaining strong oral health.</p>
+            <a href="blog-post.html" class="link-arrow">Read More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="card post reveal" data-category="cosmetic">
+            <img src="assets/images/blog-5.jpg" alt="Patient with protective glasses during a whitening treatment" loading="lazy">
+            <div class="post__meta"><time datetime="2025-03-04">March 4, 2025</time><span class="read"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>12 min read</span></div>
+            <h3 class="post__title">Everything You Need to Know About Safe and Effective Teeth Whitening</h3>
+            <p class="post__text">A simple guide to whitening treatments, how they work, and what results you can expect.</p>
+            <a href="blog-post.html" class="link-arrow">Read More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="card post reveal" data-category="prevention">
+            <img src="assets/images/blog-6.jpg" alt="Dental model of a tooth with decay" loading="lazy">
+            <div class="post__meta"><time datetime="2025-03-01">March 1, 2025</time><span class="read"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>10 min read</span></div>
+            <h3 class="post__title">Early Signs of Tooth Decay You Should Never Ignore</h3>
+            <p class="post__text">Spotting the warning signs early can help you avoid bigger treatments and protect your natural teeth.</p>
+            <a href="blog-post.html" class="link-arrow">Read More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+        <p class="empty" id="no-posts" hidden>No articles match yet. Try another category or search.</p>
+
+        <section class="newsletter reveal" aria-labelledby="news-title">
+          <div>
+            <h2 id="news-title">Clinical Insights In Your Inbox</h2>
+            <p>Subscribe to Lumina Editorial for monthly updates on dental science, wellness protocols, and exclusive clinic news.</p>
+          </div>
+          <form id="newsletter" novalidate>
+            <label for="news-email" class="sr-only">Email address</label>
+            <input id="news-email" type="email" placeholder="Enter email address" autocomplete="email">
+            <button class="btn btn--primary" type="submit">Submit</button>
+          </form>
+          <p class="newsletter__status" id="newsletter-status" role="status" aria-live="polite"></p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">Lumina Dental</a>
+          <p>Modern, gentle dental care built around your comfort, confidence, and long-term health.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="about.html#specialists">Career</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul>
+            <li><a href="tel:+3612345678">+36 1 234 5678</a></li>
+            <li><a href="mailto:hello@luminadental.com">hello@luminadental.com</a></li>
+            <li>32, Feuridi street,<br>Hungary, 4276</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Office Hours</h4>
+          <ul>
+            <li>Monday – Thursday<br>8:00 AM – 6:00 PM</li>
+            <li>Friday – Saturday<br>8:00 AM – 4:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__copy">Copyright © <span id="year">2026</span> Lumina Dental. All Rights Reserved</p>
+      <div class="footer__word" aria-hidden="true">LUMINA DENTAL</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

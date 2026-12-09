@@ -1,6 +1,13 @@
 # Lumina Dental
 
-A responsive homepage for a modern dental clinic, built with plain HTML, CSS and JavaScript (no frameworks).
+A responsive 5-page website for a modern dental clinic, built with plain HTML, CSS and JavaScript (no frameworks).
+
+## Pages
+- **Home** (`index.html`)
+- **About Us** (`about.html`): mission, technology, practice video, specialists
+- **Blogs** (`blogs.html`): featured post, working category filters and search, newsletter
+- **Blog article** (`blog-post.html`)
+- **Contact Us** (`contact.html`): form and clinic hours
 
 ## Features
 - Sticky header with an active link that follows the section in view, and a mobile hamburger menu
@@ -22,4 +29,11 @@ Put these in `assets/images/`. Until a file exists, a soft blue placeholder show
 | `hero.jpg` | Hero background (landscape, subject on the right) |
 | `doctor-1.jpg` … `doctor-6.jpg` | Specialists: Dr Wang, Dr Amelie, Dr Alex, Dr Olivia, Dr Dora, Dr Isabella (portrait) |
 | `contact.jpg` | Contact section background (dental surgery room) |
-| `blog-1.jpg` … `blog-3.jpg` | Blog cards (landscape 16:9) |
+| `blog-1.jpg` … `blog-6.jpg` | Blog cards (landscape 16:9) |
+| `blog-featured.jpg` | Featured article (smile with dental mirror) |
+| `author-david.jpg` | Dr David Tom, article author (square) |
+| `about-hero.jpg` | About page hero background |
+| `tech-1.jpg` … `tech-3.jpg` | About: 3D scanner, CBCT X-ray, dental laser |
+| `practice.jpg` | About: practice tour video cover |
+
+Video: put the practice tour at `assets/video/practice.mp4`; the play button on the About page plays it.
