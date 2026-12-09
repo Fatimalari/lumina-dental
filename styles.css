@@ -744,3 +744,38 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 }
 .prices tr.group td { text-align: left; width: auto; }
 .section__head--center .section__title { max-width: 560px; }
+
+/* ---------- Services page: matched to design ---------- */
+.services-page { gap: 14px; }
+.services-page .service { padding: 16px 16px 20px; border-radius: 8px; }
+.services-page .service__icon { width: 44px; height: 44px; border-radius: 6px; font-size: 22px; margin-bottom: 44px; }
+.services-page .service__title { font-size: 19px; font-weight: 500; color: #16192b; }
+.services-page .service__text { font-size: 15.5px; line-height: 1.5; margin: 6px 0 14px; }
+.services-page .link-arrow { font-size: 14.5px; }
+
+.cards--2 { gap: 14px; }
+.special { padding: 16px 16px 22px; border-radius: 8px; }
+.special__top { align-items: center; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.special h3 { font-size: 18px; font-weight: 500; }
+.pill-warn { border-radius: 3px; padding: 6px 10px; background: #fff3dc; color: #d18a00; font-size: 12px; font-weight: 400; }
+.special > p { margin: 16px 0 12px; max-width: 470px; font-size: 15px; line-height: 1.6; color: #4b5064; }
+.special h4 { font-size: 15px; font-weight: 500; color: #2a2e3f; margin-bottom: 10px; }
+.special .dots li { font-size: 15px; margin-bottom: 10px; }
+
+.prices { max-width: 1060px; border-radius: 8px; }
+.prices table { font-size: 15px; table-layout: fixed; }
+.prices col.c1 { width: 58%; } .prices col.c2 { width: 27%; } .prices col.c3 { width: 15%; }
+.prices th { background: var(--navy-deep); font-weight: 400; font-size: 16px; padding: 12px 14px; }
+.prices td { padding: 12px 14px; }
+.prices th:last-child, .prices td:last-child { text-align: left; width: auto; }
+.prices td:first-child { font-weight: 600; font-size: 14px; }
+.prices td:nth-child(2) { color: #4b5064; font-size: 14px; }
+.prices td:last-child { font-weight: 700; font-size: 15px; }
+.prices .group td { font-weight: 400; font-size: 16px; padding: 13px 14px; background: #e4eafc; }
+.prices .group--warn td { color: #d18a00; background: #fff6e2; }
+.from { color: #d18a00; font-weight: 400; font-size: 14px; }
+.prices-note { font-size: 14px; max-width: 680px; }
+@media (max-width: 600px) {
+  .prices table { min-width: 600px; }
+  .special__top { flex-direction: row; flex-wrap: wrap; }
+}
