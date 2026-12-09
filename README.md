@@ -8,6 +8,8 @@ A responsive 5-page website for a modern dental clinic, built with plain HTML, C
 - **Blogs** (`blogs.html`): featured post, working category filters and search, newsletter
 - **Blog articles**: one page per post (`blog-*.html`), each with its own author, content and recent posts
 - **Contact Us** (`contact.html`): form and clinic hours
+- **Services** (`services.html`): filterable treatments, specialist treatments, price table, how it works, FAQ
+- **Career** (`career.html`) and one page per open position (`job-*.html`)
 
 ## Features
 - Sticky header with an active link that follows the section in view, and a mobile hamburger menu
@@ -36,6 +38,9 @@ Put these in `assets/images/`. Until a file exists, a soft blue placeholder show
 | `author-david.jpg` | Dr David Tom, article author (square) |
 | `about-hero.jpg` | About page hero background |
 | `tech-1.jpg` … `tech-3.jpg` | About: 3D scanner, CBCT X-ray, dental laser |
+| `services-hero.jpg` | Services page hero |
+| `career-hero.jpg` | Career page hero |
+| `career-team.jpg` | Career: two team members (16:10) |
 | `practice.jpg` | About: practice tour video cover |
 
 Video: put the practice tour at `assets/video/practice.mp4`; the play button on the About page plays it.

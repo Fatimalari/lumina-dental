@@ -220,6 +220,19 @@
     });
   }
 
+  /* ---------- Simple category filters (Services) ---------- */
+  $$("[data-filter-for]").forEach((group) => {
+    const grid = document.getElementById(group.dataset.filterFor);
+    const chips = $$(".filter", group);
+    chips.forEach((chip) => chip.addEventListener("click", () => {
+      chips.forEach((c) => c.setAttribute("aria-pressed", String(c === chip)));
+      const cat = chip.dataset.filter;
+      [...grid.children].forEach((item) => {
+        item.hidden = !(cat === "all" || item.dataset.category.split(" ").includes(cat));
+      });
+    }));
+  });
+
   /* ---------- Footer year ---------- */
   const year = $("#year");
   if (year) year.textContent = new Date().getFullYear();
