@@ -649,3 +649,6 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .hours dl { margin: 0; }
+.post__title a:hover { color: var(--navy); }
+.prose strong { color: var(--text); font-weight: 600; }
+.prose p + ol { margin-top: 10px; }

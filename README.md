@@ -6,7 +6,7 @@ A responsive 5-page website for a modern dental clinic, built with plain HTML, C
 - **Home** (`index.html`)
 - **About Us** (`about.html`): mission, technology, practice video, specialists
 - **Blogs** (`blogs.html`): featured post, working category filters and search, newsletter
-- **Blog article** (`blog-post.html`)
+- **Blog articles**: one page per post (`blog-*.html`), each with its own author, content and recent posts
 - **Contact Us** (`contact.html`): form and clinic hours
 
 ## Features
