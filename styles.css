@@ -15,7 +15,7 @@
   --icon-bg: #eef2fd;
   --star: #f5b400;
 
-  --font-head: "Titillium Web", system-ui, sans-serif;
+  --font-head: "Plus Jakarta Sans", system-ui, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --radius: 10px;
@@ -91,7 +91,8 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   font-family: var(--font-head);
   font-weight: 700;
   font-size: clamp(26px, 3vw, 34px);
-  line-height: 1.25;
+  line-height: 1.2;
+  letter-spacing: -.01em;
   color: var(--navy);
   max-width: 520px;
 }
@@ -150,8 +151,9 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 .hero__content { max-width: var(--container); }
 .hero__title {
   font-family: var(--font-head); font-weight: 700;
-  font-size: clamp(36px, 5vw, 56px); line-height: 1.12;
-  max-width: 580px;
+  font-size: clamp(34px, 4.6vw, 54px); line-height: 1.1;
+  letter-spacing: -.015em;
+  max-width: 620px;
 }
 .hero__text { margin-top: 14px; max-width: 470px; font-size: 14px; color: rgba(255,255,255,.88); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
@@ -228,7 +230,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   background: radial-gradient(circle, rgba(120, 150, 255, .18), transparent 65%);
   pointer-events: none;
 }
-.emergency__title { font-family: var(--font-head); font-weight: 600; font-size: clamp(24px, 2.6vw, 30px); line-height: 1.25; }
+.emergency__title { font-family: var(--font-head); font-weight: 700; font-size: clamp(24px, 2.6vw, 30px); line-height: 1.25; letter-spacing: -.01em; }
 .emergency__text p { margin-top: 12px; max-width: 480px; font-size: 13px; color: rgba(255,255,255,.82); }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 .chips li {
