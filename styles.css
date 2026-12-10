@@ -934,12 +934,6 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 
 /* ---------- Booking, version 2 (booking.html) ---------- */
 .bk { padding-top: 40px; }
-.bk-alert { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 40px; padding: 12px 18px; border: 1px solid #f4d9b0; border-radius: 8px; background: #fff4e5; color: #6b3a05; font-size: 15px; }
-.bk-alert p { flex: 1 1 260px; }
-.bk-alert strong { font-weight: 600; }
-.bk-alert__icon svg { width: 20px; height: 20px; fill: none; stroke: #b45309; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; display: block; }
-.bk-alert__call { font-weight: 600; color: #9a4a06; text-decoration: underline; text-underline-offset: 3px; }
-.bk-alert__call:hover { color: #6b3a05; }
 
 .bk-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 28px; align-items: start; }
 .bk-layout[hidden] { display: none; }
@@ -1040,7 +1034,6 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   .bk { padding-bottom: 140px; }
 }
 @media (max-width: 600px) {
-  .bk-alert { margin-bottom: 28px; font-size: 14px; }
   .bk-group { flex-direction: column; gap: 6px; }
   .bk-group__name { padding-top: 0; }
   .bk-group .slot { min-width: 76px; }
