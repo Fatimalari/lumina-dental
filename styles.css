@@ -1066,3 +1066,31 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   .bk-side { display: block; }
   .bk-emergency { margin-top: 28px; }
 }
+
+/* ---------- Specialists: profile cards ---------- */
+.specialists .section-sub { margin-top: 12px; max-width: 560px; }
+.doc-card { display: flex; flex-direction: column; overflow: hidden; background: var(--white); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); transition: box-shadow .25s, transform .25s; }
+.doc-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
+.doc-card__photo { position: relative; height: 240px; overflow: hidden;
+  background: #dfe6fb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='40' r='19' fill='%230b2a8c' fill-opacity='.2'/%3E%3Cpath d='M12 100c0-24 17-40 38-40s38 16 38 40z' fill='%230b2a8c' fill-opacity='.2'/%3E%3C/svg%3E") center bottom / auto 88% no-repeat; }
+.doc-grid .doc-card:nth-child(2) .doc-card__photo { background-color: #e4e1f7; }
+.doc-grid .doc-card:nth-child(3) .doc-card__photo { background-color: #dceef3; }
+.doc-grid .doc-card:nth-child(4) .doc-card__photo { background-color: #f2e6ef; }
+.doc-grid .doc-card:nth-child(5) .doc-card__photo { background-color: #e8eef7; }
+.doc-grid .doc-card:nth-child(6) .doc-card__photo { background-color: #f4ece2; }
+.doc-card__photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .6s; }
+.doc-card:hover .doc-card__photo img { transform: scale(1.04); }
+.doc-card__years { position: absolute; left: 12px; top: 12px; padding: 4px 11px; border-radius: 999px; background: rgba(255,255,255,.92); color: var(--navy); font-size: 12.5px; font-weight: 600; }
+.doc-card__body { display: flex; flex-direction: column; gap: 4px; flex: 1; padding: 18px 20px 18px; }
+.doc-card__name { font-family: var(--font-head); font-weight: 700; font-size: 19px; color: var(--text); }
+.doc-card__role { font-size: 14px; font-weight: 500; color: var(--navy); }
+.doc-card__edu { display: flex; gap: 9px; align-items: flex-start; margin-top: 10px; font-size: 13.5px; line-height: 1.5; color: #4b5064; }
+.doc-card__edu svg { flex: none; width: 17px; height: 17px; margin-top: 1px; fill: none; stroke: var(--navy); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.doc-card__edu strong { color: var(--text); font-weight: 600; }
+.doc-card__edu span span { color: var(--muted); }
+.doc-card__foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: auto; padding-top: 14px; border-top: 1px solid #eef0f5; }
+.doc-card__edu + .doc-card__foot { margin-top: 16px; }
+.doc-card__next { font-size: 13px; color: var(--muted); }
+.doc-card__next strong { color: #15603f; font-weight: 600; }
+.doc-card .link-arrow { font-size: 14px; }
+@media (max-width: 600px) { .doc-card__photo { height: 220px; } }

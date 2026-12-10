@@ -9,28 +9,13 @@
   const WD = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   const MO = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   const DENTISTS = $$(".bk-opt--dentist").map((b) => b.querySelector("span").textContent);
-  const hash = (str) => { let h = 7; for (const ch of str) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h; };
   const ft = (n) => n.toLocaleString("de-DE") + " Ft";
   const short = (d) => `${WD[d.getDay()].slice(0, 3)} ${d.getDate()} ${MO[d.getMonth()].slice(0, 3)}`;
   const isTomorrow = (d) => { const t = new Date(); t.setDate(t.getDate() + 1); return d.toDateString() === t.toDateString(); };
   const dayLabel = (d) => (isTomorrow(d) ? "Tomorrow, " : "") + short(d);
   const longDate = (d) => `${WD[d.getDay()]}, ${d.getDate()} ${MO[d.getMonth()]}`;
 
-  // Next 12 opening days (closed on Sundays).
-  const days = [];
-  for (let i = 1; days.length < 12 && i < 30; i++) {
-    const n = new Date(), d = new Date(n.getFullYear(), n.getMonth(), n.getDate() + i);
-    if (d.getDay() !== 0) days.push({ date: d, key: `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}` });
-  }
-  const slots = (day, dentist) => {
-    if (hash(day.key + "full") % 5 === 0) return [];
-    const close = day.date.getDay() >= 5 ? 16 : 18, out = []; // Fri–Sat until 4 PM, Mon–Thu until 6 PM
-    for (let h = 8; h < close; h++) for (const m of ["00", "30"]) {
-      const t = `${String(h).padStart(2, "0")}:${m}`;
-      if (hash(day.key + t + dentist) % 10 < (dentist === 0 ? 6 : 3)) out.push(t);
-    }
-    return out;
-  };
+  const { days, slots } = window.LuminaAvail;
 
   const state = { step: 1, svc: null, dentist: 0, day: null, time: "", first: true, ref: "", rescheduling: false };
   const cards = $$(".bk-pick");
@@ -112,6 +97,10 @@
   const wanted = (new URLSearchParams(location.search).get("service") || "").toLowerCase();
   const preselected = wanted ? findCard(wanted === "consultation" ? "Free Consultation" : wanted) : null;
   if (preselected) choose(preselected);
+  // Arriving from a specialist's "Book with" link: choose that dentist.
+  const wantedDentist = (new URLSearchParams(location.search).get("dentist") || "").toLowerCase();
+  const dentistBtn = $$("[data-dentist]").find((b) => b.dataset.key === wantedDentist);
+  if (dentistBtn) { $$("[data-dentist]").forEach((x) => x.setAttribute("aria-pressed", String(x === dentistBtn))); state.dentist = Number(dentistBtn.dataset.dentist); }
 
   /* ---------- Step 2: dentist, day, time ---------- */
   const daysEl = $("#days"), groupsEl = $("#bk-groups");

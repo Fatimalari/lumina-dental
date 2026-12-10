@@ -148,12 +148,13 @@
               <div class="panel">
                 <p class="panel__label"><strong>Dentist</strong></p>
                 <div class="bk-opts bk-opts--dentists" role="group" aria-label="Dentist">
-                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="0" aria-pressed="true"><span>Any dentist</span><small>Most times</small></button>
-                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="1" aria-pressed="false"><span>Dr Dora</span><small>General Dentist</small></button>
-                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="2" aria-pressed="false"><span>Dr Wang</span><small>Prosthodontist</small></button>
-                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="3" aria-pressed="false"><span>Dr Amelie</span><small>Oral Surgeon</small></button>
-                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="4" aria-pressed="false"><span>Dr Alex</span><small>Periodontist</small></button>
-                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="5" aria-pressed="false"><span>Dr Olivia</span><small>Endodontist</small></button>
+                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="0" data-key="any" aria-pressed="true"><span>Any dentist</span><small>Most times</small></button>
+                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="1" data-key="dora" aria-pressed="false"><span>Dr Dora</span><small>General Dentist</small></button>
+                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="2" data-key="wang" aria-pressed="false"><span>Dr Wang</span><small>Prosthodontist</small></button>
+                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="3" data-key="amelie" aria-pressed="false"><span>Dr Amelie</span><small>Oral Surgeon</small></button>
+                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="4" data-key="alex" aria-pressed="false"><span>Dr Alex</span><small>Periodontist</small></button>
+                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="5" data-key="olivia" aria-pressed="false"><span>Dr Olivia</span><small>Endodontist</small></button>
+                <button type="button" class="bk-opt bk-opt--dentist" data-dentist="6" data-key="isabella" aria-pressed="false"><span>Dr Isabella</span><small>General Dentist</small></button>
                 </div>
                 <p class="panel__label bk-gap"><strong>Day</strong> Showing the next two weeks.</p>
                 <div class="days" id="days" role="group" aria-label="Day"></div>
@@ -308,6 +309,7 @@
     </div>
   </footer>
 
+  <script src="availability.js"></script>
   <script src="script.js"></script>
   <script src="booking.js"></script>
 </body>

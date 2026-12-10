@@ -378,6 +378,17 @@
     });
   }
 
+  /* ---------- Specialist cards: next free day (demo availability) ---------- */
+  if (window.LuminaAvail) {
+    const WD3 = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+    const MO3 = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const tomorrow = new Date(); tomorrow.setDate(tomorrow.getDate() + 1);
+    $$("[data-next-free]").forEach((el) => {
+      const d = window.LuminaAvail.nextFree(Number(el.dataset.nextFree));
+      el.textContent = !d ? "Call us" : d.date.toDateString() === tomorrow.toDateString() ? "Tomorrow" : `${WD3[d.date.getDay()]} ${d.date.getDate()} ${MO3[d.date.getMonth()]}`;
+    });
+  }
+
   /* ---------- Footer year ---------- */
   const year = $("#year");
   if (year) year.textContent = new Date().getFullYear();
