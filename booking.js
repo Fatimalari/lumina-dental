@@ -29,7 +29,7 @@
     if (d.getDay() !== 0) days.push({ date: d, key: `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}` });
   }
   const slots = (day, dentist) => {
-    if (hash(day.key + "full") % 7 === 0) return [];
+    if (hash(day.key + "full") % 5 === 0) return [];
     const close = day.date.getDay() >= 5 ? 16 : 18, out = []; // Fri–Sat until 4 PM, Mon–Thu until 6 PM
     for (let h = 8; h < close; h++) for (const m of ["00", "30"]) {
       const t = `${String(h).padStart(2, "0")}:${m}`;
@@ -156,11 +156,11 @@
     drawSoonest();
     daysEl.innerHTML = days.map((d, i) => {
       const n = slots(d, state.dentist).length, full = n === 0;
-      const badge = full ? ["full", "Full"] : n <= 4 ? ["few", `${n} left`] : ["ok", `${n} free`];
-      return `<button type="button" class="day" data-i="${i}" aria-pressed="${state.day === i}" ${full ? "disabled" : ""}>
+      const label = `${WD[d.date.getDay()]} ${d.date.getDate()} ${MO[d.date.getMonth()]}${full ? ", fully booked" : ""}`;
+      return `<button type="button" class="day${full ? " day--full" : ""}" data-i="${i}" aria-pressed="${state.day === i}" aria-label="${label}" ${full ? "disabled" : ""}>
         <span class="day__wd">${isTomorrow(d.date) ? "Tomorrow" : WD[d.date.getDay()].slice(0, 3)}</span>
         <span class="day__date">${d.date.getDate()} ${MO[d.date.getMonth()].slice(0, 3)}</span>
-        <span class="badge badge--${badge[0]}">${badge[1]}</span></button>`;
+        ${full ? '<span class="day__full">Fully booked</span>' : ""}</button>`;
     }).join("");
     $$(".day", daysEl).forEach((b) => b.addEventListener("click", () => { state.day = Number(b.dataset.i); state.time = ""; drawDays(); drawSummary(); }));
     drawTimes();
