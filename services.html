@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Services &amp; Prices | Lumina Dental</title>
-  <meta name="claude:search" content="The Services page of the Lumina Dental clinic website. Visitors filter common dental treatments by category, read about specialist treatments, compare prices in a table, see how a visit works, open FAQ answers and book an appointment. White and navy layout with cards.">
-  <meta name="description" content="Dental services and prices at Lumina Dental in Debrecen: checkups, whitening, veneers, implants, Invisalign and specialist treatments.">
+  <meta name="claude:search" content="The Services page of the Lumina Dental clinic website. Visitors filter dental treatments by category and see the price and length of each one on its card, read about specialist treatments with starting prices, compare prices in a table, see how a visit works, open FAQ answers and book an appointment. White and navy layout with cards.">
+  <meta name="description" content="Dental services and prices at Lumina Dental in Debrecen: checkups, whitening, veneers, implants, Invisalign and specialist treatments, with prices on every treatment.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@
       <div class="container">
         <span class="tag reveal">Common Treatments</span>
         <div class="section__head"><h2 class="section__title reveal">Services Most Patients Come For</h2></div>
-        <p class="section-sub reveal">Familiar treatments you can book directly, no referral needed.</p>
+        <p class="section-sub reveal">Familiar treatments you can book directly, no referral needed. Fixed prices, paid at the clinic.</p>
         <div class="filters filters--services" role="group" aria-label="Filter treatments" data-filter-for="service-grid">
             <button class="filter" data-filter="all" aria-pressed="true">All</button>
             <button class="filter" data-filter="general" aria-pressed="false">General</button>
@@ -89,58 +89,67 @@
         </div>
         <div class="cards cards--3 services-page" id="service-grid">
           <article class="card service reveal" data-category="general">
-            <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3c-2.2 0-4 1.8-4 4.3 0 2.6 1 4.4 1.6 7 .5 2.2.9 6.7 2.6 6.7 1.6 0 1.5-4.5 2.6-5.6.4-.4.8-.4 1.2-.4s.8 0 1.2.4c1.1 1.1 1 5.6 2.6 5.6 1.7 0 2.1-4.5 2.6-6.7.6-2.6 1.6-4.4 1.6-7C21 4.8 19.2 3 17 3c-1.9 0-2.9 1-5 1S8.9 3 7 3z"/><circle cx="16.5" cy="16.5" r="2.5"/><path d="M18.3 18.3 20 20"/></svg></span>
+            <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3c-2.2 0-4 1.8-4 4.3 0 2.6 1 4.4 1.6 7 .5 2.2.9 6.7 2.6 6.7 1.6 0 1.5-4.5 2.6-5.6.4-.4.8-.4 1.2-.4s.8 0 1.2.4c1.1 1.1 1 5.6 2.6 5.6 1.7 0 2.1-4.5 2.6-6.7.6-2.6 1.6-4.4 1.6-7C21 4.8 19.2 3 17 3c-1.9 0-2.9 1-5 1S8.9 3 7 3z"/><path d="M9 9.5l2 2 4-4"/></svg></span>
             <h3 class="service__title">Dental Checkups</h3>
             <p class="service__text">Preventive exam and professional clean to keep your teeth healthy</p>
-            <a href="booking.html?service=Dental+Checkups" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <div class="price-row"><span class="price-row__amount"><strong>1.040 Ft</strong><span>30 min</span></span>
+  <a href="booking.html?service=Dental+Checkups" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
           </article>
           <article class="card service reveal" data-category="general">
-            <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v5l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 14h9"/></svg></span>
+            <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><g transform="rotate(-40 12 12)"><rect x="13" y="10" width="9" height="4.5" rx="1.2"/><path d="M14.8 10V6.5M17.5 10V6.5M20.2 10V6.5M13 12.25H2.5"/></g></svg></span>
             <h3 class="service__title">Scaling &amp; Polishing</h3>
             <p class="service__text">Professional cleaning to remove plaque and keep your gums healthy</p>
-            <a href="booking.html?service=Scaling+%26+Polishing" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <div class="price-row"><span class="price-row__amount"><strong>3.500 Ft</strong><span>45 min</span></span>
+  <a href="booking.html?service=Scaling+%26+Polishing" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
           </article>
           <article class="card service reveal" data-category="emergency">
-            <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m4 4 16 16"/><path d="M14.5 4.5 19.5 9.5 9.5 19.5 4.5 14.5z"/><path d="M11 10h.01M13 12h.01"/></svg></span>
+            <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3c-2.2 0-4 1.8-4 4.3 0 2.6 1 4.4 1.6 7 .5 2.2.9 6.7 2.6 6.7 1.6 0 1.5-4.5 2.6-5.6.4-.4.8-.4 1.2-.4s.8 0 1.2.4c1.1 1.1 1 5.6 2.6 5.6 1.7 0 2.1-4.5 2.6-6.7.6-2.6 1.6-4.4 1.6-7C21 4.8 19.2 3 17 3c-1.9 0-2.9 1-5 1S8.9 3 7 3z"/><path d="M13 5.5l-2.5 4h3L11 13.5"/></svg></span>
             <h3 class="service__title">Emergency Dental Care</h3>
             <p class="service__text">Same-day appointments for toothaches, broken teeth, and urgent dental pain.</p>
-            <a href="booking.html?service=Emergency+Dental+Care" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <div class="price-row"><span class="price-row__amount"><strong>4.000 Ft</strong><span>30 min</span></span>
+  <a href="booking.html?service=Emergency+Dental+Care" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
           </article>
           <article class="card service reveal" data-category="cosmetic">
             <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3c-2.2 0-4 1.8-4 4.3 0 2.6 1 4.4 1.6 7 .5 2.2.9 6.7 2.6 6.7 1.6 0 1.5-4.5 2.6-5.6.4-.4.8-.4 1.2-.4s.8 0 1.2.4c1.1 1.1 1 5.6 2.6 5.6 1.7 0 2.1-4.5 2.6-6.7.6-2.6 1.6-4.4 1.6-7C21 4.8 19.2 3 17 3c-1.9 0-2.9 1-5 1S8.9 3 7 3z"/><path d="M15.5 6.5v3M14 8h3"/></svg></span>
             <h3 class="service__title">Teeth Whitening</h3>
             <p class="service__text">Brighten your smile up to 8 shades in a single professional in-clinic session.</p>
-            <a href="booking.html?service=Teeth+Whitening" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <div class="price-row"><span class="price-row__amount"><strong>9.000 Ft</strong><span>60 min</span></span>
+  <a href="booking.html?service=Teeth+Whitening" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
           </article>
           <article class="card service reveal" data-category="cosmetic">
-            <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="4" height="6" rx="1.5"/><rect x="10" y="5" width="4" height="6" rx="1.5"/><rect x="16" y="5" width="4" height="6" rx="1.5"/><rect x="4" y="13" width="4" height="6" rx="1.5"/><rect x="10" y="13" width="4" height="6" rx="1.5"/><rect x="16" y="13" width="4" height="6" rx="1.5"/></svg></span>
+            <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9h18c-1 6-5 9-9 9s-8-3-9-9z"/><path d="M8 9v4M12 9v5M16 9v4M5 12.5c4 1.5 10 1.5 14 0"/></svg></span>
             <h3 class="service__title">Dental Veneers</h3>
             <p class="service__text">Thin porcelain shells that cover the front of teeth for a perfect smile makeover.</p>
-            <a href="booking.html?service=Dental+Veneers" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <div class="price-row"><span class="price-row__amount"><strong>30.000 Ft</strong><span>per tooth</span></span>
+  <a href="booking.html?service=Dental+Veneers" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
           </article>
           <article class="card service reveal" data-category="implantology">
-            <span class="service__icon service__icon--fill" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.9-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.1-8 11-8 11z"/></svg></span>
+            <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 3h9c1.2 0 1.9 1.2 1.4 2.3L17 8H7L6.1 5.3C5.6 4.2 6.3 3 7.5 3z"/><path d="M9 8h6l-1 12h-4z"/><path d="M9.3 11.5h5.4M9.6 14.5h4.8M9.9 17.5h4.2"/></svg></span>
             <h3 class="service__title">Dental Implants</h3>
             <p class="service__text">Permanent replacement for missing teeth that looks, feels, and functions naturally.</p>
-            <a href="booking.html?service=Dental+Implants" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <div class="price-row"><span class="price-row__amount"><strong>1.00.000 Ft</strong><span>per implant</span></span>
+  <a href="booking.html?service=Dental+Implants" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
           </article>
           <article class="card service reveal" data-category="restorative">
             <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8l4 3 4-6 4 6 4-3-2 10H6z"/><path d="M7 21h10"/></svg></span>
             <h3 class="service__title">Crowns &amp; Bridges</h3>
             <p class="service__text">Restore damaged or missing teeth with durable, custom-fitted crowns and bridges.</p>
-            <a href="booking.html?service=Crowns+%26+Bridges" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <div class="price-row"><span class="price-row__amount"><strong>25.000 Ft</strong><span>per unit</span></span>
+  <a href="booking.html?service=Crowns+%26+Bridges" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
           </article>
           <article class="card service reveal" data-category="orthodontics">
             <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="5"/><path d="M8 7v10M12 7v10M16 7v10M3 12h18"/></svg></span>
             <h3 class="service__title">Invisalign/Braces</h3>
             <p class="service__text">Straighten misaligned teeth with clear aligners or traditional braces discreetly.</p>
-            <a href="booking.html?service=Invisalign/Braces" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <div class="price-row"><span class="price-row__amount"><strong>2.00.000 Ft</strong><span>full plan</span></span>
+  <a href="booking.html?service=Invisalign/Braces" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
           </article>
           <article class="card service reveal" data-category="restorative general">
             <span class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3c-2.2 0-4 1.8-4 4.3 0 2.6 1 4.4 1.6 7 .5 2.2.9 6.7 2.6 6.7 1.6 0 1.5-4.5 2.6-5.6.4-.4.8-.4 1.2-.4s.8 0 1.2.4c1.1 1.1 1 5.6 2.6 5.6 1.7 0 2.1-4.5 2.6-6.7.6-2.6 1.6-4.4 1.6-7C21 4.8 19.2 3 17 3c-1.9 0-2.9 1-5 1S8.9 3 7 3z"/><circle cx="12" cy="10" r="2"/></svg></span>
             <h3 class="service__title">Tooth Filling</h3>
             <p class="service__text">Repair cavities with tooth-coloured composite material that blends naturally.</p>
-            <a href="booking.html?service=Tooth+Filling" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <div class="price-row"><span class="price-row__amount"><strong>3.000 Ft</strong><span>per tooth</span></span>
+  <a href="booking.html?service=Tooth+Filling" class="link-arrow">Book Service <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
           </article>
         </div>
       </div>
@@ -157,24 +166,28 @@
             <p>A procedure to save an infected or badly damaged tooth by removing the affected pulp. Modern techniques make it virtually painless &mdash; similar to getting a filling.</p>
             <h4>You May Need This If You Experience</h4>
             <ul class="dots"><li>Severe toothache at night</li><li>Prolonged sensitivity to heat/cold</li><li>Swollen gums near a tooth</li></ul>
+            <div class="price-from"><span>Starting from</span><strong>15.000 Ft</strong><em>per canal · confirmed after your exam</em></div>
           </article>
           <article class="card special reveal">
             <div class="special__top"><h3>Periodontal Therapy</h3><span class="pill-warn">Recommended After Exam</span></div>
             <p>Deep cleaning treatment for gum disease that removes bacteria and tartar below the gumline to prevent tooth and bone loss over time.</p>
             <h4>You May Need This If You Experience</h4>
             <ul class="dots"><li>Bleeding or swollen gums</li><li>Gums pulling away from teeth</li><li>Persistent bad breath</li><li>Loose teeth</li></ul>
+            <div class="price-from"><span>Starting from</span><strong>60.000 Ft</strong><em>per quadrant · confirmed after your exam</em></div>
           </article>
           <article class="card special reveal">
             <div class="special__top"><h3>Bone Grafting</h3><span class="pill-warn">Recommended After Exam</span></div>
             <p>A procedure to rebuild bone lost due to tooth loss or gum disease &mdash; often required before dental implants to ensure a stable foundation.</p>
             <h4>You May Need This If You Experience</h4>
             <ul class="dots"><li>Missing teeth for a long time</li><li>Planning dental implants</li><li>Significant bone loss detected on X-ray</li></ul>
+            <div class="price-from"><span>Starting from</span><strong>70.000 Ft</strong><em>per site · confirmed after your exam</em></div>
           </article>
           <article class="card special reveal">
             <div class="special__top"><h3>Scaling &amp; Root Planing</h3><span class="pill-warn">Recommended After Exam</span></div>
             <p>A deeper, more thorough version of cleaning that reaches below the gumline to smooth root surfaces and eliminate bacteria buildup causing gum disease.</p>
             <h4>You May Need This If You Experience</h4>
             <ul class="dots"><li>Pockets between teeth and gums</li><li>Early to moderate gum disease</li><li>Heavy tartar buildup</li></ul>
+            <div class="price-from"><span>Starting from</span><strong>20.000 Ft</strong><em>per quadrant · confirmed after your exam</em></div>
           </article>
         </div>
       </div>
@@ -183,8 +196,8 @@
     <section class="section" id="prices" style="padding-top:24px">
       <div class="container">
         <div class="section__head section__head--center">
-          <span class="tag reveal">Transparent Pricing</span>
-          <h2 class="section__title reveal">Treatment Prices</h2>
+          <span class="tag reveal">Treatment Prices</span>
+          <h2 class="section__title reveal">Transparent Pricing</h2>
         </div>
         <p class="section-sub reveal">Clear, upfront pricing on every treatment. Common treatments are billed at a fixed price, while recommended treatments start from a base price confirmed after your exam.</p>
         <div class="prices reveal">
