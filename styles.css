@@ -942,17 +942,6 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 .bk-gap { margin-top: 26px; }
 
 /* Step 1 */
-.bk-help { margin-bottom: 18px; padding: 16px 18px; border: 1px dashed #9fb2ee; border-radius: 8px; background: var(--white); }
-.bk-help__top { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
-.bk-help__top strong { display: block; font-size: 16.5px; font-weight: 600; }
-.bk-help__top span { font-size: 15px; color: #4b5064; }
-.bk-help__toggle { padding: 10px 20px; font-size: 15px; }
-.bk-quiz { margin-top: 14px; padding-top: 14px; border-top: 1px solid #eef0f5; }
-.bk-quiz__q { margin-bottom: 10px; font-weight: 500; }
-.bk-suggest { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 12px; padding: 12px 14px; border-radius: 8px; background: var(--icon-bg); }
-.bk-suggest p { flex: 1 1 240px; }
-.bk-suggest strong { color: var(--navy); font-weight: 600; }
-.bk-suggest .btn { padding: 10px 20px; font-size: 15px; }
 .bk-opts { display: flex; flex-wrap: wrap; gap: 8px; }
 .bk-opt { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border: 1.5px solid var(--navy); border-radius: 999px; background: var(--white); color: var(--navy); font: inherit; font-size: 15px; text-decoration: none; cursor: pointer; transition: background .2s, color .2s; }
 .bk-opt:hover { background: var(--icon-bg); color: var(--navy); }

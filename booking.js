@@ -9,12 +9,6 @@
   const WD = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   const MO = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   const DENTISTS = $$(".bk-opt--dentist").map((b) => b.querySelector("span").textContent);
-  const ANSWERS = [ // answer -> suggested treatment and why
-    ["Emergency Dental Care", "It gets you a same-day visit."],
-    ["Dental Checkup", "Most people need one every 6 months."],
-    ["Teeth Whitening", "One in-clinic session."],
-    ["Free Consultation", "It's free and you'll leave with a plan."],
-  ];
   const hash = (str) => { let h = 7; for (const ch of str) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h; };
   const ft = (n) => n.toLocaleString("de-DE") + " Ft";
   const short = (d) => `${WD[d.getDay()].slice(0, 3)} ${d.getDate()} ${MO[d.getMonth()].slice(0, 3)}`;
@@ -114,22 +108,6 @@
   cards.forEach((c) => c.addEventListener("click", () => choose(c)));
   const findCard = (name) => cards.find((c) => [c.dataset.name, c.dataset.alias].some((n) => n.replace("&amp;", "&").toLowerCase() === name.toLowerCase()));
 
-  const quizToggle = $("#bk-quiz-toggle"), quiz = $("#bk-quiz");
-  quizToggle.addEventListener("click", () => {
-    quiz.hidden = !quiz.hidden;
-    quizToggle.setAttribute("aria-expanded", String(!quiz.hidden));
-    quizToggle.textContent = quiz.hidden ? "Help me choose" : "Close";
-  });
-  let suggested = null;
-  $$("[data-answer]").forEach((b, _, all) => b.addEventListener("click", () => {
-    all.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    const [name, why] = ANSWERS[Number(b.dataset.answer)];
-    suggested = findCard(name);
-    $("#bk-suggest-name").textContent = name;
-    $("#bk-suggest-why").textContent = why;
-    $("#bk-suggest").hidden = false;
-  }));
-  $("#bk-suggest-take").addEventListener("click", () => { if (suggested) { choose(suggested); go(2); } });
 
   const wanted = (new URLSearchParams(location.search).get("service") || "").toLowerCase();
   if (wanted) { const hit = findCard(wanted === "consultation" ? "Free Consultation" : wanted); if (hit) choose(hit); }
