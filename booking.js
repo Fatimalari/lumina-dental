@@ -110,7 +110,8 @@
 
 
   const wanted = (new URLSearchParams(location.search).get("service") || "").toLowerCase();
-  if (wanted) { const hit = findCard(wanted === "consultation" ? "Free Consultation" : wanted); if (hit) choose(hit); }
+  const preselected = wanted ? findCard(wanted === "consultation" ? "Free Consultation" : wanted) : null;
+  if (preselected) choose(preselected);
 
   /* ---------- Step 2: dentist, day, time ---------- */
   const daysEl = $("#days"), groupsEl = $("#bk-groups");
@@ -262,5 +263,11 @@
     go(1);
   });
 
+  // Arriving from a service's Book link: the treatment is already chosen, so start at Date & Time.
+  if (preselected) {
+    state.step = 2;
+    $$(".bstep").forEach((p) => { p.hidden = p.dataset.panel !== "2"; });
+    drawDays();
+  }
   drawSummary();
 })();
