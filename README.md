@@ -9,6 +9,7 @@ A responsive 5-page website for a modern dental clinic, built with plain HTML, C
 - **Blog articles**: one page per post (`blog-*.html`), each with its own author, content and recent posts
 - **Contact Us** (`contact.html`): form and clinic hours
 - **Services** (`services.html`): filterable treatments, specialist treatments, price table, how it works, FAQ
+- **Services 2** (`services-2.html`): a second version of Services with prices on every treatment card, kept to compare with `services.html`. Not in the menu
 - **Booking** (`booking.html`): 4-step appointment booking (treatment, date and time, details, confirmation with reference number and add-to-calendar). Demo only: nothing is sent anywhere
 - **Career** (`career.html`) and one page per open position (`job-*.html`)
 

@@ -888,3 +888,20 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   .stepper__step { flex: 1 1 0; gap: 6px; }
   .stepper__label { font-size: 11.5px; line-height: 1.3; }
 }
+
+/* ---------- Services version 2: prices on cards ---------- */
+.price-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding-top: 14px; border-top: 1px solid #eef0f5; }
+.price-row__amount { display: flex; align-items: baseline; gap: 8px; }
+.price-row__amount strong { font-size: 18px; font-weight: 700; color: var(--navy); }
+.price-row__amount span { font-size: 13.5px; color: var(--muted); }
+.price-row .link-arrow { margin: 0; }
+.services-page .service__text { margin-bottom: 16px; }
+.price-from { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; margin-top: 14px; padding: 12px 14px; border-radius: 6px; background: #fff8ec; }
+.price-from span { font-size: 14px; color: #9a5a00; }
+.price-from strong { font-size: 18px; font-weight: 700; color: var(--navy); }
+.price-from em { font-style: normal; font-size: 13.5px; color: var(--muted); }
+.see-prices { margin-top: 20px; font-size: 14.5px; color: var(--muted); }
+.see-prices a { color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.special:has(.price-from) { display: flex; flex-direction: column; }
+.special:has(.price-from) .dots { margin-bottom: 14px; }
+.special .price-from { margin-top: auto; }
