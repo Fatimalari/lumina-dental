@@ -233,6 +233,138 @@
     }));
   });
 
+  /* ---------- Booking (4 steps) ---------- */
+  const booking = $("#booking");
+  if (booking) {
+    const state = { service: "", day: null, time: "" };
+    const steps = $$(".stepper__step", booking);
+    const panels = $$(".bstep", booking);
+    const go = (n) => {
+      panels.forEach((p) => { p.hidden = p.dataset.panel !== String(n); });
+      steps.forEach((s) => {
+        const on = Number(s.dataset.step) <= n;
+        s.classList.toggle("is-active", on);
+        if (Number(s.dataset.step) === n) s.setAttribute("aria-current", "step"); else s.removeAttribute("aria-current");
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      const h = $(`[data-panel="${n}"] .bstep__title`, booking);
+      if (h) h.focus({ preventScroll: true });
+    };
+    $$("[data-next]", booking).forEach((b) => b.addEventListener("click", () => go(Number(b.dataset.next))));
+    $$("[data-back]", booking).forEach((b) => b.addEventListener("click", () => go(Number(b.dataset.back))));
+
+    // Step 1: treatment
+    const picks = $$(".pick", booking);
+    const next1 = $('[data-panel="1"] [data-next]', booking);
+    const choose = (card) => {
+      picks.forEach((c) => c.setAttribute("aria-pressed", String(c === card)));
+      state.service = card ? card.dataset.name.replace("&amp;", "&") : "";
+      next1.disabled = !card;
+    };
+    picks.forEach((c) => c.addEventListener("click", () => choose(c)));
+    $("#pick-consult").addEventListener("click", () => { choose(null); state.service = "Free Consultation"; go(2); });
+    const wanted = (new URLSearchParams(location.search).get("service") || "").toLowerCase();
+    if (wanted === "consultation") { state.service = "Free Consultation"; }
+    else if (wanted) {
+      const hit = picks.find((c) => [c.dataset.name, c.dataset.alias].some((n) => n.replace("&amp;", "&").toLowerCase() === wanted));
+      if (hit) choose(hit);
+    }
+
+    // Step 2: day and time (demo availability, generated for the next two weeks)
+    const daysEl = $("#days"), slotsEl = $("#slots"), hint = $("#time-hint");
+    const next2 = $('[data-panel="2"] [data-next]', booking);
+    const hash = (str) => { let h = 7; for (const ch of str) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h; };
+    const WD = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+    const MO = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    const days = [];
+    for (let d = new Date(), i = 0; days.length < 12 && i < 30; i++) {
+      d = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1);
+      if (d.getDay() === 0) continue; // closed on Sundays
+      const key = d.toISOString().slice(0, 10) + d.getDate();
+      const r = hash(key) % 10;
+      const status = r === 0 ? "full" : r < 4 ? "few" : "ok";
+      const close = d.getDay() >= 5 ? 16 : 18; // Fri–Sat until 4 PM, Mon–Thu until 6 PM
+      const slots = [];
+      for (let hr = 8; hr < close; hr++) {
+        for (const m of ["00", "30"]) {
+          const t = `${String(hr).padStart(2, "0")}:${m}`;
+          const roll = hash(key + t) % 10;
+          slots.push({ t, free: status === "full" ? false : status === "few" ? roll < 2 : roll < 7 });
+        }
+      }
+      if (status === "few" && !slots.some((s) => s.free)) slots[3].free = true;
+      days.push({ date: d, status, slots });
+    }
+    const LABEL = { ok: "Available", few: "Few left", full: "Fully Booked" };
+    daysEl.innerHTML = days.map((d, i) => `
+      <button type="button" class="day" data-i="${i}" aria-pressed="false" ${d.status === "full" ? "disabled" : ""}>
+        <span class="day__wd">${WD[d.date.getDay()]}</span>
+        <span class="day__date">${d.date.getDate()} ${MO[d.date.getMonth()]}</span>
+        <span class="badge badge--${d.status}">${LABEL[d.status]}</span>
+      </button>`).join("");
+    const dayBtns = $$(".day", daysEl);
+    dayBtns.forEach((b) => b.addEventListener("click", () => {
+      dayBtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      state.day = days[Number(b.dataset.i)];
+      state.time = "";
+      next2.disabled = true;
+      hint.textContent = "Choose a time that suits you.";
+      slotsEl.innerHTML = state.day.slots.map((s) =>
+        `<button type="button" class="slot" aria-pressed="false" ${s.free ? "" : "disabled"} aria-label="${s.t}${s.free ? "" : ", booked"}">${s.t}</button>`).join("");
+      $$(".slot", slotsEl).forEach((sb, _, all) => sb.addEventListener("click", () => {
+        all.forEach((x) => x.setAttribute("aria-pressed", String(x === sb)));
+        state.time = sb.textContent;
+        next2.disabled = false;
+      }));
+    }));
+
+    // Step 3: details
+    const form = $("#details");
+    const check = (input, ok) => { input.closest(".field").classList.toggle("has-error", !ok); return ok; };
+    const valid = () => {
+      const a = check(form.name, form.name.value.trim().length > 1);
+      const e = form.email.value.trim();
+      const b = check(form.email, e === "" || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e));
+      const c = check(form.phone, form.phone.value.replace(/\D/g, "").length >= 7);
+      return a && b && c;
+    };
+    form.addEventListener("input", (ev) => { if (ev.target.closest(".field.has-error")) valid(); });
+    form.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      if (!valid()) { const bad = $(".has-error input", form); if (bad) bad.focus(); return; }
+      // Demo only: there is no backend, so the booking is confirmed in the browser.
+      const name = form.name.value.trim(), phone = form.phone.value.trim();
+      const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ";
+      const ref = "LD-" + Array.from({ length: 3 }, () => chars[Math.floor(Math.random() * chars.length)]).join("") + String(Math.floor(100 + Math.random() * 900));
+      const d = state.day.date;
+      $("#c-first").textContent = name.split(/\s+/)[0];
+      $("#c-phone-text").textContent = phone.startsWith("+") ? phone : "+" + phone.replace(/\s/g, "");
+      $("#c-service").textContent = state.service;
+      $("#c-when").textContent = `${WD[d.getDay()]}, ${d.getDate()} ${MO[d.getMonth()]} · ${state.time}`;
+      $("#c-name").textContent = name;
+      $("#c-phone").textContent = phone;
+      $("#c-ref").textContent = ref;
+      state.ref = ref;
+      go(4);
+    });
+
+    // Step 4: add to calendar (.ics download)
+    $("#add-cal").addEventListener("click", () => {
+      const d = state.day.date, [hh, mm] = state.time.split(":").map(Number);
+      const start = new Date(d.getFullYear(), d.getMonth(), d.getDate(), hh, mm);
+      const end = new Date(start.getTime() + 60 * 60 * 1000);
+      const f = (x) => x.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+      const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Lumina Dental//Booking//EN", "BEGIN:VEVENT",
+        `UID:${state.ref}@luminadental.com`, `DTSTAMP:${f(new Date())}`, `DTSTART:${f(start)}`, `DTEND:${f(end)}`,
+        `SUMMARY:${state.service} – Lumina Dental`, "LOCATION:32 Feuridi street\\, Hungary\\, 4276",
+        `DESCRIPTION:Reference ${state.ref}. Please arrive 10 minutes early.`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
+      a.download = "lumina-dental-appointment.ics";
+      document.body.appendChild(a); a.click(); a.remove();
+    });
+  }
+
   /* ---------- Footer year ---------- */
   const year = $("#year");
   if (year) year.textContent = new Date().getFullYear();
