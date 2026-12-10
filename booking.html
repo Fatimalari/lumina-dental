@@ -41,13 +41,13 @@
     <section class="section booking" id="booking">
       <div class="container">
         <ol class="stepper" aria-label="Booking progress">
-          <li class="stepper__step is-active" data-step="1"><span class="stepper__num">1</span><span class="stepper__label">Select Treatment</span></li>
-          <li class="stepper__line" aria-hidden="true"></li>
-          <li class="stepper__step" data-step="2"><span class="stepper__num">2</span><span class="stepper__label">Select Date &amp; Time</span></li>
-          <li class="stepper__line" aria-hidden="true"></li>
-          <li class="stepper__step" data-step="3"><span class="stepper__num">3</span><span class="stepper__label">Your Details</span></li>
-          <li class="stepper__line" aria-hidden="true"></li>
-          <li class="stepper__step" data-step="4"><span class="stepper__num">4</span><span class="stepper__label">Booking Confirmed</span></li>
+          <li class="stepper__step is-current" data-step="1"><button type="button" class="stepper__btn" disabled><span class="stepper__num"><span class="stepper__n">1</span><svg class="stepper__tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="stepper__label">Select Treatment</span><span class="stepper__sub">In progress</span></button></li>
+          <li class="stepper__line" data-line="1" aria-hidden="true"></li>
+          <li class="stepper__step" data-step="2"><button type="button" class="stepper__btn" disabled><span class="stepper__num"><span class="stepper__n">2</span><svg class="stepper__tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="stepper__label">Select Date &amp; Time</span><span class="stepper__sub"></span></button></li>
+          <li class="stepper__line" data-line="2" aria-hidden="true"></li>
+          <li class="stepper__step" data-step="3"><button type="button" class="stepper__btn" disabled><span class="stepper__num"><span class="stepper__n">3</span><svg class="stepper__tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="stepper__label">Your Details</span><span class="stepper__sub"></span></button></li>
+          <li class="stepper__line" data-line="3" aria-hidden="true"></li>
+          <li class="stepper__step" data-step="4"><button type="button" class="stepper__btn" disabled><span class="stepper__num"><span class="stepper__n">4</span><svg class="stepper__tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="stepper__label">Booking Confirmed</span><span class="stepper__sub"></span></button></li>
         </ol>
 
         <!-- Step 1: treatment -->

@@ -241,15 +241,28 @@
     const panels = $$(".bstep", booking);
     const go = (n) => {
       panels.forEach((p) => { p.hidden = p.dataset.panel !== String(n); });
+      const subs = [
+        state.service,
+        state.day && state.time ? `${WD[state.day.date.getDay()].slice(0, 3)} ${state.day.date.getDate()} ${MO[state.day.date.getMonth()].slice(0, 3)} · ${state.time}` : "",
+        $("#details").name.value.trim(),
+        "Booked",
+      ];
       steps.forEach((s) => {
-        const on = Number(s.dataset.step) <= n;
-        s.classList.toggle("is-active", on);
-        if (Number(s.dataset.step) === n) s.setAttribute("aria-current", "step"); else s.removeAttribute("aria-current");
+        const k = Number(s.dataset.step), done = k < n || n === 4, cur = k === n && !done;
+        const btn = $(".stepper__btn", s), label = $(".stepper__label", s).textContent;
+        s.classList.toggle("is-done", done);
+        s.classList.toggle("is-current", cur);
+        $(".stepper__sub", s).textContent = done ? subs[k - 1] : cur ? "In progress" : "";
+        btn.disabled = !(done && n < 4);
+        btn.setAttribute("aria-label", label + (done ? ", done" : cur ? ", current step" : "") + (done && n < 4 ? ". Change" : ""));
+        if (cur) s.setAttribute("aria-current", "step"); else s.removeAttribute("aria-current");
       });
+      $$(".stepper__line", booking).forEach((l) => l.classList.toggle("is-done", Number(l.dataset.line) < n));
       window.scrollTo({ top: 0, behavior: "smooth" });
       const h = $(`[data-panel="${n}"] .bstep__title`, booking);
       if (h) h.focus({ preventScroll: true });
     };
+    $$(".stepper__btn", booking).forEach((b) => b.addEventListener("click", () => go(Number(b.closest(".stepper__step").dataset.step))));
     $$("[data-next]", booking).forEach((b) => b.addEventListener("click", () => go(Number(b.dataset.next))));
     $$("[data-back]", booking).forEach((b) => b.addEventListener("click", () => go(Number(b.dataset.back))));
 

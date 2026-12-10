@@ -907,3 +907,27 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 .special .price-from { margin-top: auto; }
 .services-page .service:has(.price-row) .service__icon { margin-bottom: 36px; }
 .services-page .service:has(.price-row) .service__text { color: #4b5064; margin-top: 4px; }
+
+/* ---------- Booking progress: ticks for finished steps ---------- */
+.stepper__btn { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: center; }
+.stepper__btn:disabled { cursor: default; opacity: 1; }
+.stepper__btn:not(:disabled) { cursor: pointer; }
+.stepper__btn:not(:disabled):hover .stepper__label { text-decoration: underline; }
+.stepper__btn:focus-visible { outline: 2px solid #2f5bea; outline-offset: 4px; border-radius: 8px; }
+.stepper__num { box-sizing: border-box; background: #f1f2f6; border: 0; color: #8a93ab; font-weight: 600; transition: background .25s, box-shadow .25s; }
+.stepper__tick { display: none; width: 22px; height: 22px; fill: none; stroke: #ffffff; stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
+.stepper__sub { min-height: 1.3em; margin-top: -6px; font-size: 13.5px; color: #6b7085; }
+.stepper__step.is-done .stepper__num { background: #2f5bea; box-shadow: 0 3px 8px rgba(47, 91, 234, .35); }
+.stepper__step.is-done .stepper__n { display: none; }
+.stepper__step.is-done .stepper__tick { display: block; }
+.stepper__step.is-done .stepper__label { color: var(--navy); font-weight: 500; }
+.stepper__step.is-current .stepper__num { background: var(--white); border: 2px solid #2f5bea; box-shadow: 0 0 0 5px #dfe7fd; color: #2f5bea; font-weight: 700; }
+.stepper__step.is-current .stepper__label { color: var(--navy); font-weight: 700; }
+.stepper__step.is-current .stepper__sub { color: #2f5bea; }
+.stepper__line { height: 3px; border-radius: 2px; background: #e1e4ec; transition: background .25s; }
+.stepper__line.is-done { background: #2f5bea; }
+@media (max-width: 600px) {
+  .stepper__btn { gap: 6px; }
+  .stepper__sub { display: none; }
+  .stepper__tick { width: 18px; height: 18px; }
+}
