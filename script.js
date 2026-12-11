@@ -396,3 +396,24 @@
 
 /* team v3 */
 document.querySelectorAll('.tm-card').forEach(c=>c.addEventListener('click',e=>{if(e.target.closest('a'))return;const o=c.classList.contains('is-open');document.querySelectorAll('.tm-card.is-open').forEach(x=>x.classList.remove('is-open'));if(!o)c.classList.add('is-open');}));
+
+/* service fill */
+(() => {
+  // The whole service card opens booking; on touch screens the navy fill shows first.
+  const touch = window.matchMedia("(hover: none)").matches;
+  document.querySelectorAll(".service:not(.pick)").forEach((card) => {
+    const link = card.querySelector(".link-arrow");
+    if (!link) return;
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("a")) {
+        if (!touch) return;
+        e.preventDefault();
+      }
+      card.classList.add("is-pressed");
+      setTimeout(() => { window.location.href = link.href; }, touch ? 280 : 0);
+    });
+    card.addEventListener("touchstart", () => {}, { passive: true });
+  });
+  window.addEventListener("pageshow", () => document.querySelectorAll(".service.is-pressed").forEach((c) => c.classList.remove("is-pressed")));
+})();
+/* service fill end */
