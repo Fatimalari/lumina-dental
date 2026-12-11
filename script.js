@@ -415,5 +415,16 @@ document.querySelectorAll('.tm-card').forEach(c=>c.addEventListener('click',e=>{
     card.addEventListener("touchstart", () => {}, { passive: true });
   });
   window.addEventListener("pageshow", () => document.querySelectorAll(".service.is-pressed").forEach((c) => c.classList.remove("is-pressed")));
+  // Career job cards are links: on touch screens show the navy fill, then open the job.
+  document.querySelectorAll("a.job").forEach((card) => {
+    card.addEventListener("touchstart", () => {}, { passive: true });
+    card.addEventListener("click", (e) => {
+      if (!touch) return;
+      e.preventDefault();
+      card.classList.add("is-pressed");
+      setTimeout(() => { window.location.href = card.href; }, 280);
+    });
+  });
+  window.addEventListener("pageshow", () => document.querySelectorAll(".job.is-pressed").forEach((c) => c.classList.remove("is-pressed")));
 })();
 /* service fill end */

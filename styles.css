@@ -1152,6 +1152,29 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 @media (prefers-reduced-motion: reduce) {
   .service:not(.pick)::before { transition: none; }
 }
+
+/* career job cards: same fill */
+.job { position: relative; overflow: hidden; isolation: isolate; }
+.job::before { content: ""; position: absolute; inset: 0; z-index: -1; transform: scaleY(0); transform-origin: 50% 100%; transition: transform .5s cubic-bezier(.22,.8,.24,1); }
+.job h3, .job .job__type, .job p { transition: color .25s .1s, border-color .25s .1s; }
+@media (hover: hover) and (pointer: fine) {
+  .job::before { background: #e8eefd; }
+  .job:hover::before { transform: scaleY(1); }
+  .job:hover { border-color: #c9d5f6; }
+  .job:hover p { border-color: #d3ddf7; }
+}
+@media (hover: none) {
+  .job::before { background: var(--navy); transition-duration: .3s; }
+  .job:hover { transform: none; box-shadow: var(--shadow); border-color: var(--line); }
+  .job:active::before, .job.is-pressed::before { transform: scaleY(1); }
+  .job:active, .job.is-pressed { border-color: var(--navy); }
+  .job:active h3, .job.is-pressed h3 { color: #fff; }
+  .job:active .job__type, .job.is-pressed .job__type { color: rgba(255,255,255,.7); }
+  .job:active p, .job.is-pressed p { color: rgba(255,255,255,.78); border-color: rgba(255,255,255,.18); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .job::before { transition: none; }
+}
 /* service fill end */
 
 /* faq split */
