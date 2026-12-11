@@ -1096,7 +1096,9 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 @media (max-width: 600px) { .doc-card__photo { height: 220px; } }
 
 /* team v3 */
-.tm-head{gap:14px;margin-bottom:44px}
+.tm-head{gap:0;margin:0 0 32px}
+.tm-head .section__title{margin:18px 0 0}
+.specialists .tm-head .section-sub{margin:12px auto 0;max-width:560px}
 .tm-head .section__title{max-width:none}
 .tm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .tm-card{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;cursor:pointer;box-shadow:0 0 0 5px #fff,0 0 0 6px #e6e9f2;outline:none}
