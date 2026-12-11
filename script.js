@@ -399,7 +399,7 @@ document.querySelectorAll('.tm-card').forEach(c=>c.addEventListener('click',e=>{
 
 /* service fill */
 (() => {
-  // The whole service card opens booking; on touch screens the navy fill shows first.
+  // The whole service card opens booking; on touch screens the fill shows first.
   const touch = window.matchMedia("(hover: none)").matches;
   document.querySelectorAll(".service:not(.pick)").forEach((card) => {
     const link = card.querySelector(".link-arrow");
@@ -415,7 +415,7 @@ document.querySelectorAll('.tm-card').forEach(c=>c.addEventListener('click',e=>{
     card.addEventListener("touchstart", () => {}, { passive: true });
   });
   window.addEventListener("pageshow", () => document.querySelectorAll(".service.is-pressed").forEach((c) => c.classList.remove("is-pressed")));
-  // Career job cards are links: on touch screens show the navy fill, then open the job.
+  // Career job cards are links: on touch screens show the fill, then open the job.
   document.querySelectorAll("a.job").forEach((card) => {
     card.addEventListener("touchstart", () => {}, { passive: true });
     card.addEventListener("click", (e) => {

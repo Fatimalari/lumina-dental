@@ -1136,18 +1136,13 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   .service:not(.pick):hover .price-row { border-color: #d3ddf7; }
 }
 @media (hover: none) {
-  .service:not(.pick)::before { background: var(--navy); transition-duration: .3s; }
+  .service:not(.pick)::before { background: #e8eefd; transition-duration: .3s; }
   .service:not(.pick):hover { transform: none; box-shadow: var(--shadow); border-color: var(--line); }
   .service:not(.pick):hover .service__icon { background: var(--icon-bg); color: var(--navy); }
   .service:not(.pick):active::before, .service:not(.pick).is-pressed::before { transform: scaleY(1); }
-  .service:not(.pick):active, .service:not(.pick).is-pressed { border-color: var(--navy); }
-  .service:not(.pick):active .service__title, .service:not(.pick).is-pressed .service__title,
-  .service:not(.pick):active .price-row__amount strong, .service:not(.pick).is-pressed .price-row__amount strong,
-  .service:not(.pick):active .link-arrow, .service:not(.pick).is-pressed .link-arrow { color: #fff; }
-  .service:not(.pick):active .service__text, .service:not(.pick).is-pressed .service__text { color: rgba(255,255,255,.78); }
-  .service:not(.pick):active .price-row__amount span, .service:not(.pick).is-pressed .price-row__amount span { color: rgba(255,255,255,.7); }
-  .service:not(.pick):active .price-row, .service:not(.pick).is-pressed .price-row { border-color: rgba(255,255,255,.18); }
-  .service:not(.pick):active .service__icon, .service:not(.pick).is-pressed .service__icon { background: #fff; color: var(--navy); }
+  .service:not(.pick):active, .service:not(.pick).is-pressed { border-color: #c9d5f6; }
+  .service:not(.pick):active .price-row, .service:not(.pick).is-pressed .price-row { border-color: #d3ddf7; }
+  .service:not(.pick):active .service__icon, .service:not(.pick).is-pressed .service__icon { background: var(--navy); color: #fff; }
 }
 @media (prefers-reduced-motion: reduce) {
   .service:not(.pick)::before { transition: none; }
@@ -1164,13 +1159,11 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   .job:hover p { border-color: #d3ddf7; }
 }
 @media (hover: none) {
-  .job::before { background: var(--navy); transition-duration: .3s; }
+  .job::before { background: #e8eefd; transition-duration: .3s; }
   .job:hover { transform: none; box-shadow: var(--shadow); border-color: var(--line); }
   .job:active::before, .job.is-pressed::before { transform: scaleY(1); }
-  .job:active, .job.is-pressed { border-color: var(--navy); }
-  .job:active h3, .job.is-pressed h3 { color: #fff; }
-  .job:active .job__type, .job.is-pressed .job__type { color: rgba(255,255,255,.7); }
-  .job:active p, .job.is-pressed p { color: rgba(255,255,255,.78); border-color: rgba(255,255,255,.18); }
+  .job:active, .job.is-pressed { border-color: #c9d5f6; }
+  .job:active p, .job.is-pressed p { border-color: #d3ddf7; }
 }
 @media (prefers-reduced-motion: reduce) {
   .job::before { transition: none; }
