@@ -393,3 +393,6 @@
   const year = $("#year");
   if (year) year.textContent = new Date().getFullYear();
 })();
+
+/* team v3 */
+document.querySelectorAll('.tm-card').forEach(c=>c.addEventListener('click',e=>{if(e.target.closest('a'))return;const o=c.classList.contains('is-open');document.querySelectorAll('.tm-card.is-open').forEach(x=>x.classList.remove('is-open'));if(!o)c.classList.add('is-open');}));

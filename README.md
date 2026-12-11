@@ -11,6 +11,7 @@ A responsive 5-page website for a modern dental clinic, built with plain HTML, C
 - **Services** (`services.html`): filterable treatments with the price and length on every card, specialist treatments with starting prices, price table, how it works, FAQ
 - **Services, version 1** (`services-1.html`): the earlier Services page without prices on the cards, kept for reference. Not in the menu. (`services-2.html` now forwards to `services.html`.)
 - **Home, version 1** (`index-1.html`): the homepage with the earlier specialists section (large photo cards), kept for reference. Not in the menu
+- **Home, version 2** (`index-2.html`): the homepage with the profile-card specialists section (education, next free day, "Book with" link), kept for reference. Not in the menu
 - **Booking** (`booking.html`, `booking.js`): 4-step appointment booking with prices and lengths on every treatment, a "help me choose" question, an emergency call banner, the soonest free slot, a choice of dentist, times grouped by morning/afternoon/evening, a live booking summary (a bar at the bottom on phones), a review with Edit links, and a confirmation with calendar links, what to bring, reschedule and cancel. Demo only: nothing is sent anywhere
 - **Booking, version 1** (`booking-1.html`): the earlier booking page, kept for reference. Not in the menu
 - **Career** (`career.html`) and one page per open position (`job-*.html`)
