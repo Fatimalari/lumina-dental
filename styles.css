@@ -1153,3 +1153,15 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   .service:not(.pick)::before { transition: none; }
 }
 /* service fill end */
+
+/* faq split */
+.faq-split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: start; }
+.faq-split__intro { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.faq-split__intro .section__title { margin: 0; }
+.faq-split__intro p { font-size: 15px; color: #4b5064; max-width: 360px; }
+.faq-split .faq { max-width: none; margin: 0; }
+.faq-split .faq details:first-child { border-top: 1px solid var(--line); }
+@media (max-width: 900px) {
+  .faq-split { grid-template-columns: 1fr; gap: 28px; }
+}
+/* faq split end */
