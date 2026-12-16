@@ -1214,22 +1214,13 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 .hero__ghost { border: 1.5px solid var(--navy); color: var(--navy); background: #fff; }
 .hero__ghost:hover { background: var(--navy); color: #fff; }
 .hero-c__media { position: relative; margin-top: 44px; }
-.hero-c__photo { height: clamp(300px, 34vw, 460px); border-radius: 24px; background: #eef0f4 url('assets/images/hero-doctor.jpg') 30% 26% / cover no-repeat; box-shadow: 0 30px 60px rgba(11, 42, 140, .12); }
-.hero-c__chips { position: absolute; right: 24px; bottom: 24px; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; margin: 0; padding: 0; list-style: none; }
-.hero-c__chips li { display: flex; align-items: center; gap: 8px; padding: 8px 16px 8px 8px; border-radius: 999px; background: rgba(255, 255, 255, .94); box-shadow: 0 8px 20px rgba(11, 42, 140, .1); font-size: 14px; color: #3a3e4e; }
-.hero-c__chips i { width: 24px; height: 24px; border-radius: 50%; background: #e3e9fb; color: var(--navy); display: grid; place-items: center; }
-.hero-c__chips svg { width: 13px; height: 13px; stroke-width: 2.6; }
-@media (max-width: 900px) {
-  .hero-c__chips { position: static; justify-content: center; margin-top: 18px; }
-  .hero-c__chips li { box-shadow: none; border: 1px solid var(--line); background: #fff; }
-}
+.hero-c__photo { height: clamp(340px, 50vw, 640px); border-radius: 24px; background: #eef0f4 url('assets/images/hero-doctor.jpg') 30% 30% / cover no-repeat; box-shadow: 0 30px 60px rgba(11, 42, 140, .12); }
 @media (max-width: 600px) {
   .hero-c { padding: 32px 0 40px; }
   .hero-c__title { font-size: 34px; }
   .hero-c__text { font-size: 15px; }
   .hero-c__actions { margin-top: 22px; }
   .hero-c__media { margin-top: 26px; }
-  .hero-c__photo { height: 250px; border-radius: 18px; background-size: auto 125%; background-position: 22% 22%; }
-  .hero-c__chips { flex-direction: column; align-items: center; gap: 8px; }
-}
+  .hero-c__photo { height: 360px; border-radius: 18px; background-size: auto 112%; background-position: 22% 20%; }
+  }
 /* hero photo end */
