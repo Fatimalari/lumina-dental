@@ -1234,9 +1234,9 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   .hero-k__card::after { background: linear-gradient(90deg, rgba(30,45,88,.94) 0%, rgba(30,45,88,.82) 38%, rgba(30,45,88,.35) 58%, rgba(30,45,88,0) 75%); }
 }
 /* phones: photo on top of the card, muted navy rises from the bottom */
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .hero-k__card { min-height: 0; display: block; padding: 340px 20px 32px; border-radius: 18px; }
-  .hero-k__img { inset: 0 0 auto 0; height: 520px; background-size: auto 520px; background-position: 76% 0; }
+  .hero-k__img { inset: 0 0 auto 0; height: 520px; background-size: cover; background-position: 76% 0; }
   .hero-k__card::after { background: linear-gradient(180deg, rgba(30,45,88,0) 34%, rgba(30,45,88,.88) 52%, #1e2d58 64%); }
   .hero-k__copy { max-width: none; position: relative; }
   .hero-k__title { font-size: 34px; }
@@ -1248,4 +1248,20 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   .hero-k { padding-top: 10px; }
   .hero-k > .container { width: calc(100% - 20px); }
 }
+.hero-k__title span { color: #b9c9ff; }
+/* heading layout C: text bottom-left like a magazine cover, badge top-right */
+@media (min-width: 901px) {
+  .hero-k__card { align-items: flex-end; padding-bottom: 56px; }
+  .hero-k__copy { max-width: 780px; }
+  .hero-k__title { font-size: clamp(44px, 5vw, 72px); line-height: 1.02; }
+  .hero-k__text { max-width: 420px; margin-top: 22px; }
+  .hero-k__btns { margin-top: 26px; }
+  .hero-k__badge { position: absolute; top: 32px; right: 32px; margin: 0; background: rgba(255,255,255,.95); color: var(--navy); border: 0; box-shadow: 0 10px 30px rgba(11,42,140,.18); }
+  .hero-k__badge:hover { background: #fff; }
+  .hero-k__badge i { background: var(--navy); color: #fff; }
+  .hero-k__badge small { color: #4b5064; }
+  .hero-k__card::after { background: linear-gradient(90deg, rgba(30,45,88,.9) 0%, rgba(30,45,88,.7) 36%, rgba(30,45,88,.15) 60%, rgba(30,45,88,.05) 100%), linear-gradient(0deg, rgba(30,45,88,.75) 0%, rgba(30,45,88,0) 55%); }
+}
+@media (max-width: 900px) { .hero-k__title { font-size: 36px; } }
+@media (min-width: 601px) and (max-width: 900px) { .hero-k__btns, .hero-k__text { max-width: 440px; } }
 /* hero photo end */
