@@ -1197,3 +1197,9 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   .prices .group td { font-size: 14px; padding: 11px 14px; }
 }
 /* prices phone end */
+
+/* map link */
+.info div a.info__map { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+.info__map svg { width: 15px; height: 15px; stroke-width: 2; transition: transform .2s; }
+.info__map:hover svg { transform: translateX(3px); }
+/* map link end */
