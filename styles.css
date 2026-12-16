@@ -1205,7 +1205,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 /* map link end */
 
 /* hero photo */
-.hero-c { background: linear-gradient(180deg, #f2f5fe 0%, #fff 78%); padding: 64px 0 72px; text-align: center; border-top: 1px solid #edf0f6; }
+.hero-c { background: var(--bg); padding: 64px 0 72px; text-align: center; border-top: 1px solid #edf0f6; }
 .hero-c__copy { display: flex; flex-direction: column; align-items: center; }
 .hero-c__title { font-family: var(--font-head); font-weight: 700; color: var(--navy); font-size: clamp(34px, 4.4vw, 58px); line-height: 1.08; letter-spacing: -.02em; max-width: 840px; }
 .hero-c__title span { color: var(--blue, #2f5bea); }
