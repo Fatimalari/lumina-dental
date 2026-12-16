@@ -1264,4 +1264,29 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 }
 @media (max-width: 900px) { .hero-k__title { font-size: 36px; } }
 @media (min-width: 601px) and (max-width: 900px) { .hero-k__btns, .hero-k__text { max-width: 440px; } }
+/* light version: aligner photo on its own sky-blue background */
+.hero-k--light .hero-k__card { background: #dbebfa; color: var(--navy); }
+.hero-k--light .hero-k__card::after { background: none; }
+.hero-k--light .hero-k__img { background-image: url('assets/images/hero-aligners.jpg'); }
+.hero-k--light .hero-k__title { color: var(--navy); }
+.hero-k--light .hero-k__title span { color: #2f5bea; }
+.hero-k--light .hero-k__text { color: #3f4a66; }
+.hero-k--light .hero-k__b1 { background: var(--navy); color: #fff; }
+.hero-k--light .hero-k__b1 i { background: #fff; color: var(--navy); }
+.hero-k--light .hero-k__b1:hover { box-shadow: 0 10px 24px rgba(11,42,140,.25); }
+.hero-k--light .hero-k__b2 { border-color: var(--navy); color: var(--navy); background: rgba(255,255,255,.5); }
+.hero-k--light .hero-k__b2:hover { background: var(--navy); color: #fff; }
+.hero-k--light .hero-k__badge { position: static; margin-top: 24px; background: #fff; color: var(--navy); border: 0; box-shadow: 0 8px 24px rgba(11,42,140,.1); }
+.hero-k--light .hero-k__badge i { background: var(--navy); color: #fff; }
+.hero-k--light .hero-k__badge small { color: #4b5064; }
+@media (min-width: 901px) {
+  .hero-k--light .hero-k__card { align-items: center; padding-bottom: 64px; }
+  .hero-k--light .hero-k__img { top: 0; right: 0; bottom: auto; height: 100%; width: auto; aspect-ratio: 2000 / 1428; background-size: cover; background-position: center; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14%); mask-image: linear-gradient(90deg, transparent 0, #000 14%); }
+  .hero-k--light .hero-k__copy { max-width: min(560px, 46%); }
+  .hero-k--light .hero-k__title { font-size: clamp(40px, 4.4vw, 62px); }
+}
+@media (max-width: 900px) {
+  .hero-k--light .hero-k__card { padding-top: 350px; }
+  .hero-k--light .hero-k__img { height: 330px; background-position: 60% 30%; }
+}
 /* hero photo end */
