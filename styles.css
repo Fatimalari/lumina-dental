@@ -1207,7 +1207,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 /* hero photo */
 .hero-k { padding: 16px 0 0; background: var(--bg); }
 .hero-k__card { position: relative; isolation: isolate; overflow: hidden; border-radius: 22px; min-height: clamp(520px, 46vw, 620px); display: flex; align-items: center; padding: 56px 64px; color: #fff; background: #1e2d58; }
-.hero-k__img { position: absolute; z-index: -2; right: -6%; bottom: 0; height: 112%; aspect-ratio: 3 / 2; background: url('assets/images/hero-doctor-flip.jpg') center / cover no-repeat; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 24%); mask-image: linear-gradient(90deg, transparent 0, #000 24%); }
+.hero-k__img { position: absolute; z-index: -2; right: -10%; top: -24%; width: 111%; aspect-ratio: 3 / 2; background: url('assets/images/hero-doctor-flip.jpg') center / cover no-repeat; }
 .hero-k__card::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(30,45,88,.92) 0%, rgba(30,45,88,.78) 32%, rgba(30,45,88,.35) 52%, rgba(30,45,88,.06) 72%, rgba(30,45,88,.08) 100%); }
 .hero-k__copy { max-width: 500px; }
 .hero-k__title { font-family: var(--font-head); font-weight: 600; font-size: clamp(38px, 4.3vw, 56px); line-height: 1.06; letter-spacing: -.025em; color: #fff; }
@@ -1228,6 +1228,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 .hero-k__badge small { display: block; font-size: 12.5px; color: rgba(255,255,255,.75); }
 @media (max-width: 1024px) {
   .hero-k__card { padding: 48px 40px; }
+  .hero-k__img { inset: 0; width: auto; aspect-ratio: auto; background-size: cover; background-position: 85% 22%; }
   .hero-k__copy { max-width: 46%; }
   .hero-k__card::after { background: linear-gradient(90deg, rgba(30,45,88,.94) 0%, rgba(30,45,88,.82) 38%, rgba(30,45,88,.35) 58%, rgba(30,45,88,0) 75%); }
 }
@@ -1236,7 +1237,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   .hero-k { padding-top: 12px; }
   .hero-k .container { width: calc(100% - 24px); }
   .hero-k__card { min-height: 0; display: block; padding: 340px 22px 26px; border-radius: 18px; }
-  .hero-k__img { inset: 0 0 auto 0; right: 0; height: 520px; aspect-ratio: auto; background-size: auto 520px; background-position: 76% 0; -webkit-mask-image: none; mask-image: none; }
+  .hero-k__img { inset: 0 0 auto 0; height: 520px; background-size: auto 520px; background-position: 76% 0; }
   .hero-k__card::after { background: linear-gradient(180deg, rgba(30,45,88,0) 34%, rgba(30,45,88,.88) 52%, #1e2d58 64%); }
   .hero-k__copy { max-width: none; position: relative; }
   .hero-k__title { font-size: 34px; }
