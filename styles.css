@@ -1205,7 +1205,7 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 /* map link end */
 
 /* hero photo */
-#home.hero .hero__bg { background-size: 112%; background-position: right 8%; }
+#home.hero .hero__bg { background-size: cover; background-position: center 12%; animation: none; transform: none; }
 #home.hero::after { background: linear-gradient(90deg, rgba(14,20,38,.86) 0%, rgba(14,20,38,.62) 40%, rgba(14,20,38,.1) 70%, rgba(14,20,38,0) 100%); }
 @media (max-width: 1024px) {
   #home.hero .hero__bg { background-size: cover; background-position: 70% 20%; }
