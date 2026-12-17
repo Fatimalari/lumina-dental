@@ -1218,3 +1218,16 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   #home.hero .hero__actions .btn { flex: 0 0 auto; padding: 13px 20px; }
 }
 /* hero photo end */
+
+/* about hero */
+#top.hero--page { min-height: min(calc(100vh - var(--header-h)), 720px); }
+#top.hero--page .hero__bg { background-size: cover; background-position: center 45%; animation: none; transform: none; }
+#top.hero--page::after { background: linear-gradient(90deg, rgba(14,20,38,.86) 0%, rgba(14,20,38,.62) 40%, rgba(14,20,38,.1) 70%, rgba(14,20,38,0) 100%); }
+@media (max-width: 1024px) { #top.hero--page .hero__bg { background-position: 55% center; } }
+@media (max-width: 600px) {
+  #top.hero--page { min-height: calc(100vh - 64px); min-height: calc(100svh - 64px); padding: 0; display: flex; align-items: flex-end; }
+  #top.hero--page .hero__content { padding-bottom: 40px; }
+  #top.hero--page .hero__bg { background-position: 52% center; }
+  #top.hero--page::after { background: linear-gradient(180deg, rgba(14,20,38,.05) 0%, rgba(14,20,38,.15) 35%, rgba(14,20,38,.8) 62%, rgba(14,20,38,.92) 100%); }
+}
+/* about hero end */
