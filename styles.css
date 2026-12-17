@@ -1270,3 +1270,12 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   #services .cards > .card:nth-child(n+4) { display: none; }
 }
 /* home services phone end */
+
+/* booking dentists phone */
+@media (max-width: 600px) {
+  .bk-opts--dentists { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .bk-opts--dentists .bk-opt--dentist { width: 100%; min-height: 58px; padding: 10px 14px; justify-content: center; }
+  .bk-opts--dentists .bk-opt--dentist span { font-weight: 600; }
+  .bk-opts--dentists .bk-opt--dentist[data-key="any"] { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: space-between; min-height: 50px; }
+}
+/* booking dentists phone end */
