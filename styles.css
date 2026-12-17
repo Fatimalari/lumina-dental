@@ -1231,3 +1231,19 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   #top.hero--page::after { background: linear-gradient(180deg, rgba(14,20,38,.05) 0%, rgba(14,20,38,.15) 35%, rgba(14,20,38,.8) 62%, rgba(14,20,38,.92) 100%); }
 }
 /* about hero end */
+
+/* career hero */
+.hero--career { min-height: min(calc(100vh - var(--header-h)), 720px); }
+.hero--career .hero__bg { background-size: cover; background-position: center 12%; animation: none; transform: none; }
+.hero--career::after { background: linear-gradient(90deg, rgba(14,20,38,.86) 0%, rgba(14,20,38,.62) 40%, rgba(14,20,38,.1) 70%, rgba(14,20,38,0) 100%); }
+@media (min-width: 601px) and (max-width: 1024px) {
+  .hero--career .hero__bg { background-position: 95% center; }
+  .hero--career .hero__content > * { max-width: 52%; }
+}
+@media (max-width: 600px) {
+  .hero--career { min-height: calc(100vh - 64px); min-height: calc(100svh - 64px); padding: 0; display: flex; align-items: flex-end; }
+  .hero--career .hero__content { padding-bottom: 40px; }
+  .hero--career .hero__bg { background-position: 68% center; }
+  .hero--career::after { background: linear-gradient(180deg, rgba(14,20,38,.05) 0%, rgba(14,20,38,.15) 35%, rgba(14,20,38,.8) 62%, rgba(14,20,38,.92) 100%); }
+}
+/* career hero end */
